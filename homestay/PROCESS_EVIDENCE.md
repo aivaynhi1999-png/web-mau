@@ -22,3 +22,9 @@ Quy trình: `/workspace/company-os/playbooks/quy-trinh-web-9-buoc.md`. Kiểm tr
 - Số điện thoại 0900 000 000, Zalo, Messenger, địa chỉ, giá, đánh giá đều là minh họa; link Zalo/Messenger chưa thử với tài khoản thật.
 - Ảnh Unsplash không phải ảnh của một cơ sở thật; một số ảnh gallery (đồi cỏ, núi) không chắc chụp ở Đà Lạt – đã ghi chú "ảnh minh họa" trên trang.
 - Chưa đo lượng truy cập thực tế (không dùng analytics, có chủ đích).
+
+## Cập nhật 14/12/2026 ~12:15 ICT – nút Zalo/Messenger trỏ trang demo
+- Mọi nút Zalo/Messenger (kể cả "Hỏi phòng trống qua Zalo", "Đặt combo qua Zalo" và nút ở trang tổng hợp) nay trỏ `lien-he-mau.html` (trang dùng chung ở gốc). Nút Gọi giữ nguyên `tel:0900000000`.
+- Trang mới: https://aivaynhi1999-png.github.io/web-mau/lien-he-mau.html – có nhãn "Website mẫu – nội dung minh họa", giải thích đây là demo, link về trang tổng hợp và về 3 mẫu.
+- html-validate 5 trang: 0 lỗi. Live: 5 URL trả 200; không còn link `zalo.me`/`m.me`; Chrome 360/1280px: 0 ảnh hỏng, 0 lỗi console, 0 link nội bộ hỏng. Công cụ tính tiền homestay 6/6 PASS.
+- Lighthouse mobile live sau sửa (báo cáo `*/lighthouse/mobile-live-lienhe.report.*`): xem `validation/lighthouse-live-lienhe-summary.txt`. Trang `lien-he-mau.html` cố ý đặt `noindex` nên SEO của riêng nó là 60 (audit is-crawlable); trang này không phải trang bán hàng.

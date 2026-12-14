@@ -1,0 +1,93 @@
+{
+ "results": [
+  {
+   "page": "hub",
+   "viewport": "mobile-360",
+   "overflow": 0,
+   "imgs": 3,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 11,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "hub",
+   "viewport": "desktop-1280",
+   "overflow": 0,
+   "imgs": 3,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 11,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "cafe",
+   "viewport": "mobile-360",
+   "overflow": 0,
+   "imgs": 7,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 30,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "cafe",
+   "viewport": "desktop-1280",
+   "overflow": 0,
+   "imgs": 7,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 30,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "spa",
+   "viewport": "mobile-360",
+   "overflow": 0,
+   "imgs": 5,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 29,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "spa",
+   "viewport": "desktop-1280",
+   "overflow": 0,
+   "imgs": 5,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 29,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "homestay",
+   "viewport": "mobile-360",
+   "overflow": 0,
+   "imgs": 10,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 36,
+   "errors": [],
+   "failed": []
+  },
+  {
+   "page": "homestay",
+   "viewport": "desktop-1280",
+   "overflow": 0,
+   "imgs": 10,
+   "broken": [],
+   "h1": 1,
+   "linkCount": 36,
+   "errors": [],
+   "failed": []
+  }
+ ],
+ "badInternalLinks": []
+}
