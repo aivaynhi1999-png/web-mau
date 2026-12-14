@@ -25,4 +25,15 @@ Tất cả ảnh lấy từ Unsplash (https://unsplash.com/license: dùng miễn
 - Maria Ilves – https://unsplash.com/photos/ihmo0uRQ3jA
 - Mykyta Shamota – https://unsplash.com/photos/IdHc6n-EdW0
 
+Thêm ngày 14/12/2026 cho 3 mẫu mùa Tết (cùng giấy phép Unsplash):
+- Elist Nguyen – https://unsplash.com/photos/6s-UApo0dR4 (áo dài đỏ), https://unsplash.com/photos/elxwnmgjmv4 (áo dài xanh bạc hà), https://unsplash.com/photos/OsdetXwU1-o (áo dài trắng), https://unsplash.com/photos/vUE__DdBH7A (áo dài trắng, nón lá)
+- Ao Dai Hoi An – https://unsplash.com/photos/-KTrUqWFrwE (áo dài gấm, đèn lồng)
+- Nhi Ly – https://unsplash.com/photos/nYi3uPltAR0 (đèn lồng đỏ)
+- Jesse Collins – https://unsplash.com/photos/XCHhSPhXsiI (chó golden retriever con)
+- Aleksandar Cvetanovic – https://unsplash.com/photos/A7nK49HCqSI (mèo ngủ)
+- Joshua Chun – https://unsplash.com/photos/Nhgva0MVRmc (chó ngủ trên giường)
+- Lorren & Loki – https://unsplash.com/photos/SHJ9MZbpIwQ (chó đốm trong bồn tắm)
+- Raelle Cameron – https://unsplash.com/photos/nk7XHNafPQ4 (chó bull Pháp)
+Ảnh người trong mẫu áo dài chỉ là ảnh minh họa theo giấy phép Unsplash; không dùng để ám chỉ khách hàng hay người mẫu của tiệm nào.
+
 Icon/bản đồ: SVG tự vẽ trong mã nguồn. Phông chữ: phông hệ thống, không tải phông ngoài.
