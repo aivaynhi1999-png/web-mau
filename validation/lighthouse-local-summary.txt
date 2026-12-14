@@ -1,0 +1,8 @@
+cafe/lighthouse/mobile-local.report.json | http://127.0.0.1:8099/cafe/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 1.6 s TBT 0 ms CLS 0
+   - performance largest-contentful-paint 0.99 1.6 s
+spa/lighthouse/mobile-local.report.json | http://127.0.0.1:8099/spa/ | form: mobile | P 98 A 100 BP 100 SEO 100 | LCP 1.9 s TBT 130 ms CLS 0
+   - performance largest-contentful-paint 0.98 1.9 s
+   - performance total-blocking-time 0.96 130 ms
+homestay/lighthouse/mobile-local.report.json | http://127.0.0.1:8099/homestay/ | form: mobile | P 99 A 100 BP 100 SEO 100 | LCP 2.0 s TBT 10 ms CLS 0
+   - performance largest-contentful-paint 0.97 2.0 s
+lighthouse-hub/mobile-local.report.json | http://127.0.0.1:8099/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 0.9 s TBT 0 ms CLS 0
