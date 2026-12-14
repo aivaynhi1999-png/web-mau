@@ -1,0 +1,5 @@
+cafe/lighthouse/mobile-live.report.json | https://aivaynhi1999-png.github.io/web-mau/cafe/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 1.1 s TBT 70 ms CLS 0
+   - performance total-blocking-time 0.99 70 ms
+spa/lighthouse/mobile-live.report.json | https://aivaynhi1999-png.github.io/web-mau/spa/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 1.4 s TBT 0 ms CLS 0
+homestay/lighthouse/mobile-live.report.json | https://aivaynhi1999-png.github.io/web-mau/homestay/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 1.5 s TBT 0 ms CLS 0
+lighthouse-hub/mobile-live.report.json | https://aivaynhi1999-png.github.io/web-mau/ | form: mobile | P 100 A 100 BP 100 SEO 100 | LCP 0.9 s TBT 0 ms CLS 0

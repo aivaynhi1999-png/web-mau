@@ -1,0 +1,130 @@
+{
+ "cafe": {
+  "local": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "1.6 s",
+   "FCP": "0.8 s",
+   "TBT": "0 ms",
+   "CLS": "0",
+   "KB": 154,
+   "fetchTime": "2026-12-14T05:04:43.102Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  },
+  "live": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "1.1 s",
+   "FCP": "1.0 s",
+   "TBT": "70 ms",
+   "CLS": "0",
+   "KB": 142,
+   "fetchTime": "2026-12-14T05:07:02.108Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  }
+ },
+ "spa": {
+  "local": {
+   "P": 98,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "1.9 s",
+   "FCP": "0.8 s",
+   "TBT": "130 ms",
+   "CLS": "0",
+   "KB": 206,
+   "fetchTime": "2026-12-14T05:04:51.203Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  },
+  "live": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "1.4 s",
+   "FCP": "1.0 s",
+   "TBT": "0 ms",
+   "CLS": "0",
+   "KB": 195,
+   "fetchTime": "2026-12-14T05:07:10.175Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  }
+ },
+ "homestay": {
+  "local": {
+   "P": 99,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "2.0 s",
+   "FCP": "0.8 s",
+   "TBT": "10 ms",
+   "CLS": "0",
+   "KB": 285,
+   "fetchTime": "2026-12-14T05:04:59.143Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  },
+  "live": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "1.5 s",
+   "FCP": "0.9 s",
+   "TBT": "0 ms",
+   "CLS": "0",
+   "KB": 271,
+   "fetchTime": "2026-12-14T05:07:18.025Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  }
+ },
+ "hub": {
+  "local": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "0.9 s",
+   "FCP": "0.8 s",
+   "TBT": "0 ms",
+   "CLS": "0",
+   "KB": 125,
+   "fetchTime": "2026-12-14T05:05:07.041Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  },
+  "live": {
+   "P": 100,
+   "A": 100,
+   "BP": 100,
+   "SEO": 100,
+   "LCP": "0.9 s",
+   "FCP": "0.9 s",
+   "TBT": "0 ms",
+   "CLS": "0",
+   "KB": 117,
+   "fetchTime": "2026-12-14T05:07:25.899Z",
+   "ua": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWe",
+   "lh": "13.8.0",
+   "thr": "simulate"
+  }
+ }
+}

@@ -39,7 +39,7 @@ for (const r of results.filter((x) => x.viewport === "mobile-360")) {
   for (const l of new Set(r._links)) {
     if (/^(https?:|tel:|mailto:)/.test(l)) continue;
     if (l.startsWith("#")) { continue; }
-    const u = new URL(l, base + pbase + (pbase.endsWith("/") || pbase === "" ? "" : "/"));
+    const u = new URL(l, base + (pbase === "" ? "/" : pbase));
     const res = await fetch(u); if (res.status !== 200) bad.push(r.page + " -> " + l + " " + res.status);
   }
 }

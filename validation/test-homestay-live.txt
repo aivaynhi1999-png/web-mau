@@ -1,0 +1,7 @@
+PASS mặc định 2 đêm A-frame => Tạm tính: 1.300.000₫ cho 2 đêm
+PASS đổi sang phòng gia đình => Tạm tính: 2.400.000₫ cho 2 đêm
+PASS 3 đêm gia đình => Tạm tính: 3.600.000₫ cho 3 đêm
+PASS giới hạn tối đa 30 đêm => Tạm tính: 36.000.000₫ cho 30 đêm
+PASS ô trống -> tối thiểu 1 đêm => Tạm tính: 1.200.000₫ cho 1 đêm
+PASS bấm nút Tính tiền không tải lại trang => https://aivaynhi1999-png.github.io/web-mau/homestay/
+ALL PASS
