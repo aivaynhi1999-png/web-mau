@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://aivaynhi1999-png.github.io/web-mau/sitemap.xml
