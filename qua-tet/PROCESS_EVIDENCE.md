@@ -1,5 +1,5 @@
 # QUY TRÌNH 9 BƯỚC – mẫu "Mứt Nhà An – Hộp quà Tết 2027" (nháp, chưa công khai)
-Cập nhật: 15/12/2026 ~08:20 ICT. Nhánh: draft-qua-tet (repo web-mau-smb), commit ee222e8. KHÔNG push.
+Cập nhật: 15/12/2026 ~08:20 ICT. Nhánh: draft-qua-tet (repo web-mau-smb), commit 05aec8f. KHÔNG push.
 
 | Bước | Nội dung | Bằng chứng | Trạng thái |
 |---|---|---|---|
