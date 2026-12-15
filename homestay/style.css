@@ -97,3 +97,5 @@ h1,h2{font-weight:800;letter-spacing:-.01em}
 @media(min-width:860px){.rooms{grid-template-columns:repeat(3,1fr)}.amen{grid-template-columns:repeat(3,1fr)}}
 section.hero{padding:0}
 .calc .btn{margin-top:14px;width:100%}
+
+.want-like{margin-top:12px;padding:12px 14px;border:1px dashed #ffe1b0;border-radius:12px}

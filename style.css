@@ -96,3 +96,11 @@ section.hero{padding:0}
 .gap{margin-top:24px}
 .backlist{margin-top:24px}
 .backlist li{margin:6px 0}
+.price-scroll{overflow-x:auto;margin:14px 0}
+.price-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:.95rem}
+.price-table th,.price-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table thead th{background:var(--soft);color:var(--ink)}
+.price-table td.price{white-space:nowrap}
+.terms{padding-left:20px;margin:10px 0 0}
+.cta-bar-2{grid-template-columns:repeat(2,1fr)}
+.want-like{margin-top:12px;padding:12px 14px;border:1px dashed #ffe1b0;border-radius:12px}

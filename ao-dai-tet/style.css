@@ -110,3 +110,5 @@ section.hero{padding:0}
 @media(min-width:860px){.aodai{grid-template-columns:repeat(5,1fr);gap:14px}}
 
 :root{--bg:#fff8ef;--ink:#3a1410;--muted:#5d3a33;--accent:#b3262b;--soft:#f9e6d3;--card:#fff;--line:#ecd2b8;--head:Georgia,"Times New Roman",serif}
+
+.want-like{margin-top:12px;padding:12px 14px;border:1px dashed #ffe1b0;border-radius:12px}
