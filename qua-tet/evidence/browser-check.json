@@ -11,12 +11,12 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 2106
+    "loadMs": 2140
   },
   {
     "page": "qua-tet",
     "viewport": "mobile-390",
-    "status": 304,
+    "status": 200,
     "overflowPx": 0,
     "images": 4,
     "brokenImages": [],
@@ -25,12 +25,12 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 1986
+    "loadMs": 2021
   },
   {
     "page": "qua-tet",
     "viewport": "desktop-1280",
-    "status": 304,
+    "status": 200,
     "overflowPx": 0,
     "images": 4,
     "brokenImages": [],
@@ -39,7 +39,7 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 2180
+    "loadMs": 2433
   },
   {
     "page": "hub",
@@ -53,12 +53,12 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 2385
+    "loadMs": 2350
   },
   {
     "page": "hub",
     "viewport": "mobile-390",
-    "status": 304,
+    "status": 200,
     "overflowPx": 0,
     "images": 7,
     "brokenImages": [],
@@ -67,7 +67,7 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 2324
+    "loadMs": 2542
   },
   {
     "page": "hub",
@@ -81,7 +81,7 @@
     "consoleErrors": [],
     "failedRequests": [],
     "badLinks": [],
-    "loadMs": 2040
+    "loadMs": 2045
   },
   {
     "ctaClick": "hero Zalo",
