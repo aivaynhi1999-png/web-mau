@@ -110,3 +110,7 @@ section.hero{padding:0}
 .faq details p{margin:.6em 0 0;color:var(--muted)}
 .per{font-size:.4em;font-weight:400}
 .spaced{margin-top:14px}
+
+.faq summary{display:flex;align-items:center;min-height:44px}
+
+.steps{list-style:none;padding:0}

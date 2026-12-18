@@ -150,3 +150,5 @@ section.hero{padding:0}
 @media(min-width:560px){.flowers{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:860px){.flowers{grid-template-columns:repeat(4,1fr)}.filters{grid-template-columns:1.3fr 1fr}}
 .want-like{margin-top:12px;padding:12px 14px;border:1px dashed var(--accent);border-radius:12px}
+
+.faq summary{display:flex;align-items:center;min-height:44px}
