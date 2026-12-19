@@ -54,6 +54,14 @@
 @media(min-width:860px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
 .pay-last{margin:0}
 .pay-box{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:18px 20px}
+.kit-grid{display:grid;gap:20px;margin-top:18px}
+@media(min-width:860px){.kit-grid{grid-template-columns:repeat(2,1fr)}}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.kit-badge{align-self:flex-start;background:var(--accent);color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.82rem;letter-spacing:.03em}
+.kit h3{margin:0;font-size:1.35rem}
+.kit .kit-price{font:700 1.8rem/1.1 var(--head);color:var(--accent);margin:0}
+.kit .kit-price small{font:500 .88rem/1.2 system-ui,sans-serif;color:var(--muted)}
+.kit .actions{margin-top:auto}
 </style>
 <script type="application/ld+json">
 {
@@ -169,7 +177,7 @@
 <header class="site">
 <div class="wrap bar">
 <a class="brand" href="../">Li Pi Studio<small>Fixed-price digital services</small></a>
-<nav aria-label="Main menu"><ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#payment">Payment</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="../">Websites</a></li></ul></nav>
+<nav aria-label="Main menu"><ul><li><a href="#services">Services</a></li><li><a href="#toolkits">Toolkits</a></li><li><a href="#how">How it works</a></li><li><a href="#payment">Payment</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="../">Websites</a></li></ul></nav>
 <div class="header-cta"><a class="btn btn-call btn-sm" href="mailto:aivaynhi1999@gmail.com?subject=Li%20Pi%20Studio%20services%20enquiry">Discuss your project</a></div>
 </div>
 </header>
@@ -286,6 +294,48 @@
 </div>
 </section>
 
+<section id="toolkits">
+<div class="wrap">
+<p class="eyebrow">Digital products</p>
+<h2>Instant-Download Toolkits</h2>
+<p class="lead">Prefer to do it yourself? Download ready-to-use toolkits as a ZIP right after checkout. One-time price, no subscription.</p>
+<div class="kit-grid">
+
+<article class="kit" id="audit-kit">
+<span class="kit-badge">Instant ZIP download</span>
+<h3>Website &amp; Conversion Audit Kit</h3>
+<p class="kit-price">$29 <small>one-time · instant download</small></p>
+<p>Check your own website for speed, search and conversion issues in minutes, then turn the findings into a clear client-ready report.</p>
+<ul class="svc-list">
+<li>Zero-dependency Python command-line scanner with 40+ speed, SEO &amp; conversion checks</li>
+<li>Score from 0 to 100 plus a client-ready HTML report</li>
+<li>50-point conversion checklist</li>
+<li>5 client proposal templates</li>
+</ul>
+<div class="actions">
+<a class="btn btn-call" href="https://aivaynhi.gumroad.com/l/website-conversion-audit-kit" target="_blank" rel="noopener noreferrer">Get the $29 Audit Kit</a>
+</div>
+</article>
+
+<article class="kit" id="ops-kit">
+<span class="kit-badge">Instant ZIP download</span>
+<h3>Small Business Ops &amp; Automation Toolkit</h3>
+<p class="kit-price">$49 <small>one-time · instant download</small></p>
+<p>Automate everyday admin with scripts you can run yourself, safe to test first before anything changes.</p>
+<ul class="svc-list">
+<li>5 ready-to-run Python scripts: lead routing, uptime &amp; SSL monitor, invoice &amp; expense tracker, competitor price watcher, daily ops digest</li>
+<li>2 importable n8n workflows</li>
+<li>Dry-run safe by default</li>
+</ul>
+<div class="actions">
+<a class="btn btn-call" href="https://aivaynhi.gumroad.com/l/smb-ops-automation-toolkit" target="_blank" rel="noopener noreferrer">Get the $49 Ops Toolkit</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
 <section class="alt" id="how">
 <div class="wrap">
 <p class="eyebrow">How it works</p>
@@ -304,7 +354,7 @@
 <h2>Simple, secure checkout</h2>
 <div class="pay-box">
 <p>Pay in USD with <strong>Visa, Mastercard, American Express, Apple Pay or Google Pay via Gumroad checkout</strong>. You receive a receipt by email. We never ask for your card details by email or message.</p>
-<p class="pay-last">Already approved an <a href="https://aivaynhi.gumroad.com/l/website-349" target="_blank" rel="noopener">AI-Ready website ($349)</a>? Use its checkout link. The $99 audit report, $149 research sprint and $299 starter workflow can be ordered directly through the checkout buttons above; if you are unsure about the scope, email us first. For the other services, email us first so we confirm the scope and send you the right checkout link.</p>
+<p class="pay-last">Already approved an <a href="https://aivaynhi.gumroad.com/l/website-349" target="_blank" rel="noopener">AI-Ready website ($349)</a>? Use its checkout link. The $99 audit report, $149 research sprint and $299 starter workflow can be ordered directly through the checkout buttons above; if you are unsure about the scope, email us first. For the other services, email us first so we confirm the scope and send you the right checkout link. The <a href="#toolkits">instant-download toolkits</a> are delivered as a ZIP right after Gumroad checkout.</p>
 </div>
 </div>
 </section>
