@@ -1,0 +1,338 @@
+{
+  "phien_ban": 1,
+  "tieu_de": "Trạm Lọc Việc Làm Thời Vụ & Phòng Trọ TP.HCM",
+  "cap_nhat": "20/12/2026",
+  "lien_he_tram": {
+    "ten": "Li Pi Studio",
+    "zalo": "0964390179",
+    "zalo_hien_thi": "0964 390 179",
+    "email": "aivaynhi1999@gmail.com"
+  },
+  "lien_ket": "https://aivaynhi1999-png.github.io/web-mau/viec-tro-tphcm/",
+  "quan": [
+    "TP. Thủ Đức",
+    "Quận 1",
+    "Quận 3",
+    "Quận 6",
+    "Quận 7",
+    "Quận 12",
+    "Bình Thạnh",
+    "Tân Bình",
+    "Gò Vấp",
+    "Bình Tân",
+    "Tân Phú",
+    "Bình Chánh"
+  ],
+  "quan_lien_ke": {
+    "TP. Thủ Đức": [
+      "Bình Thạnh",
+      "Quận 1",
+      "Quận 7",
+      "Quận 12",
+      "Gò Vấp"
+    ],
+    "Quận 1": [
+      "Quận 3",
+      "Bình Thạnh",
+      "TP. Thủ Đức",
+      "Quận 7"
+    ],
+    "Quận 3": [
+      "Quận 1",
+      "Bình Thạnh",
+      "Tân Bình"
+    ],
+    "Quận 6": [
+      "Tân Phú",
+      "Bình Tân",
+      "Bình Chánh",
+      "Quận 7"
+    ],
+    "Quận 7": [
+      "Quận 1",
+      "TP. Thủ Đức",
+      "Bình Chánh",
+      "Quận 6"
+    ],
+    "Quận 12": [
+      "Gò Vấp",
+      "Tân Bình",
+      "TP. Thủ Đức"
+    ],
+    "Bình Thạnh": [
+      "Quận 1",
+      "Quận 3",
+      "Gò Vấp",
+      "TP. Thủ Đức"
+    ],
+    "Tân Bình": [
+      "Quận 3",
+      "Tân Phú",
+      "Gò Vấp",
+      "Quận 12"
+    ],
+    "Gò Vấp": [
+      "Quận 12",
+      "Tân Bình",
+      "Bình Thạnh",
+      "TP. Thủ Đức"
+    ],
+    "Bình Tân": [
+      "Tân Phú",
+      "Quận 6",
+      "Bình Chánh"
+    ],
+    "Tân Phú": [
+      "Tân Bình",
+      "Bình Tân",
+      "Quận 6"
+    ],
+    "Bình Chánh": [
+      "Bình Tân",
+      "Quận 6",
+      "Quận 7"
+    ]
+  },
+  "tin": [
+    {
+      "id": "viec-mau-01",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Bảo vệ ca đêm tại kho hàng",
+      "quan": "TP. Thủ Đức",
+      "muc_luong": "280.000–350.000₫/ca",
+      "luong_so": 280000,
+      "don_vi": "ca",
+      "nhom": "bao-ve",
+      "thoi_gian": "Ca đêm 18:00–06:00",
+      "the": [
+        "luong_lien",
+        "khong_kinh_nghiem",
+        "khong_thu_phi"
+      ],
+      "mo_ta": "Trông coi cổng kho, ghi sổ xe ra vào. Có chỗ nghỉ giữa ca. Chỉ cần căn cước.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-02",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Đóng gói đơn hàng sàn thương mại điện tử",
+      "quan": "Bình Tân",
+      "muc_luong": "25.000–30.000₫/giờ",
+      "luong_so": 25000,
+      "don_vi": "gio",
+      "nhom": "kho",
+      "thoi_gian": "Ca sáng hoặc ca chiều, 8 tiếng",
+      "the": [
+        "luong_lien",
+        "khong_kinh_nghiem"
+      ],
+      "mo_ta": "Dán tem, đóng thùng, xếp hàng lên kệ. Có người hướng dẫn ngay ca đầu.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-03",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Phục vụ quán ăn trưa",
+      "quan": "Quận 1",
+      "muc_luong": "25.000–32.000₫/giờ",
+      "luong_so": 25000,
+      "don_vi": "gio",
+      "nhom": "quan",
+      "thoi_gian": "10:00–14:00 hoặc 17:00–22:00",
+      "the": [
+        "khong_kinh_nghiem",
+        "gio_tu_do"
+      ],
+      "mo_ta": "Bưng bê, dọn bàn, hỗ trợ thu ngân. Phù hợp sinh viên làm thêm.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-04",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Nhân sự hỗ trợ sự kiện cuối tuần",
+      "quan": "Quận 7",
+      "muc_luong": "300.000–430.000₫/ca",
+      "luong_so": 300000,
+      "don_vi": "ca",
+      "nhom": "quan",
+      "thoi_gian": "Thứ Bảy, Chủ nhật",
+      "the": [
+        "luong_lien",
+        "khong_thu_phi"
+      ],
+      "mo_ta": "Đón khách, phát nước, sắp xếp ghế. Được phát áo khi đến làm, không thu tiền áo.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-05",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Giao hàng nội thành bằng xe máy",
+      "quan": "Gò Vấp",
+      "muc_luong": "10–18 triệu/tháng",
+      "luong_so": 10000000,
+      "don_vi": "thang",
+      "nhom": "giao-hang",
+      "thoi_gian": "Toàn thời gian, nghỉ 4 ngày/tháng",
+      "the": [
+        "khong_thu_phi"
+      ],
+      "mo_ta": "Giao hàng khu Gò Vấp và vùng lân cận. Cần có xe máy và bằng lái.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-06",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Bảo vệ tòa nhà văn phòng",
+      "quan": "Bình Thạnh",
+      "muc_luong": "250.000–320.000₫/ca",
+      "luong_so": 250000,
+      "don_vi": "ca",
+      "nhom": "bao-ve",
+      "thoi_gian": "Ca ngày 06:00–18:00",
+      "the": [
+        "luong_lien"
+      ],
+      "mo_ta": "Trực sảnh, hướng dẫn khách gửi xe. Ưu tiên người đã từng làm bảo vệ.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-07",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Phân loại và đóng gói hàng kho",
+      "quan": "Tân Bình",
+      "muc_luong": "28.000–35.000₫/giờ",
+      "luong_so": 28000,
+      "don_vi": "gio",
+      "nhom": "kho",
+      "thoi_gian": "Linh hoạt theo ca, đăng ký trước 1 ngày",
+      "the": [
+        "luong_lien",
+        "khong_kinh_nghiem",
+        "gio_tu_do"
+      ],
+      "mo_ta": "Kiểm đếm, phân loại hàng theo mã. Làm theo giờ, báo ca trước.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "viec-mau-08",
+      "loai": "viec",
+      "is_sample": true,
+      "tieu_de": "Pha chế quán trà sữa",
+      "quan": "Tân Phú",
+      "muc_luong": "26.000–33.000₫/giờ",
+      "luong_so": 26000,
+      "don_vi": "gio",
+      "nhom": "quan",
+      "thoi_gian": "Ca tối 17:00–22:00",
+      "the": [
+        "khong_kinh_nghiem",
+        "gio_tu_do"
+      ],
+      "mo_ta": "Pha chế theo công thức có sẵn, dọn quầy. Quán hướng dẫn 2 buổi đầu.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-01",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng trọ gần khu công nghiệp, có gác",
+      "quan": "TP. Thủ Đức",
+      "muc_luong": "1,8 triệu/tháng",
+      "gia_so": 1800000,
+      "dien_tich": "18 m²",
+      "the": [
+        "duoi_2_5",
+        "gan_kcn",
+        "khong_coc_truoc"
+      ],
+      "mo_ta": "Có gác lửng, nhà vệ sinh riêng, giờ giấc tự do. Điện nước tính theo đồng hồ.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-02",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng trọ có cửa sổ, gần chợ",
+      "quan": "Bình Thạnh",
+      "muc_luong": "2,8 triệu/tháng",
+      "gia_so": 2800000,
+      "dien_tich": "20 m²",
+      "the": [
+        "duoi_3_5"
+      ],
+      "mo_ta": "Phòng thoáng, có chỗ để xe, gần trường đại học.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-03",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng ở ghép cho sinh viên",
+      "quan": "Tân Bình",
+      "muc_luong": "1,9 triệu/tháng",
+      "gia_so": 1900000,
+      "dien_tich": "25 m² (ở ghép 2 người)",
+      "the": [
+        "duoi_2_5",
+        "o_ghep"
+      ],
+      "mo_ta": "Ở ghép cùng giới, có tủ khóa riêng. Gần nhiều tuyến xe buýt.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-04",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng trọ cho người đi làm ca",
+      "quan": "Gò Vấp",
+      "muc_luong": "2,2 triệu/tháng",
+      "gia_so": 2200000,
+      "dien_tich": "16 m²",
+      "the": [
+        "duoi_2_5",
+        "o_ghep",
+        "khong_coc_truoc"
+      ],
+      "mo_ta": "Giờ giấc tự do, phù hợp người làm ca đêm. Có nhận ở ghép.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-05",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng trọ có máy lạnh",
+      "quan": "Quận 7",
+      "muc_luong": "3,2 triệu/tháng",
+      "gia_so": 3200000,
+      "dien_tich": "22 m²",
+      "the": [
+        "duoi_3_5"
+      ],
+      "mo_ta": "Máy lạnh, bình nóng lạnh, khu yên tĩnh. Giá chưa gồm điện nước.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    },
+    {
+      "id": "tro-mau-06",
+      "loai": "tro",
+      "is_sample": true,
+      "tieu_de": "Phòng trọ giá rẻ sát khu công nghiệp",
+      "quan": "Bình Tân",
+      "muc_luong": "1,6 triệu/tháng",
+      "gia_so": 1600000,
+      "dien_tich": "15 m²",
+      "the": [
+        "duoi_2_5",
+        "gan_kcn"
+      ],
+      "mo_ta": "Phòng nhỏ gọn cho 1–2 người, gần khu công nghiệp.",
+      "lien_he": "0900 000 000 (Số mẫu)"
+    }
+  ]
+}
