@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SellerProfitStudio" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0F5B6B</item>
+        <item name="android:navigationBarColor">#F8F6F1</item>
+        <item name="android:windowBackground">#F8F6F1</item>
+    </style>
+</resources>
