@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2F31CBB05D1CE6FE860E5BC0 /* Marketplace.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6CEB9C84F32DD467A80859 /* Marketplace.swift */; };
+		2FFBDE0E859C95BDFE85C0AE /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88108FBE21D58AF5D18D83B0 /* RootView.swift */; };
+		303177AA80E03F73DE8F15D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47D3BEB9C40B4692D8798855 /* Assets.xcassets */; };
+		4419CA386D03C5DD0E02CD21 /* SavedScenariosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 837A54B9268E1F41B2FBEBC0 /* SavedScenariosView.swift */; };
+		4607B7D4B555EDFEDCC9C073 /* SellerProfitStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B451545FD75146C59053E77 /* SellerProfitStudioApp.swift */; };
+		4AD288CAC5A0DB2935BAD997 /* SamplePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1FA0120F9F0108970600EE /* SamplePreset.swift */; };
+		57A6D66A85A2766ED12EE6E6 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A541836705D009CC94CB4E20 /* AppTheme.swift */; };
+		68DFF2536BD3CAF5AC9BB0BA /* StudioComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87B90D752E5AC6D386B15107 /* StudioComponents.swift */; };
+		69A90D8F6B4F261AD7689830 /* ScenarioStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E45884AEA71A56611A65B11 /* ScenarioStore.swift */; };
+		6C7531C5D387374CCE33C552 /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5140ABCE388E9306B27CC0 /* CalculatorView.swift */; };
+		803BDDF223E835399AE0CDF7 /* CalculatorInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4F22B3EF2F45FE9618DA45 /* CalculatorInput.swift */; };
+		81B4CF3A6E3C68D6987D6618 /* ComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53350E5E6B31577277C59FB /* ComparisonView.swift */; };
+		8643573DF791B180F06517E7 /* ProfitEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50CD95EBB601ABC9929E5D88 /* ProfitEngine.swift */; };
+		8CB1B0F87C70973A85605C6F /* CalculatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3B4A280245371F67E8C703 /* CalculatorViewModel.swift */; };
+		C1080399D5589EE0C3970884 /* ProfitEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDEF8A9D4D7B5E44D5078006 /* ProfitEngineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		48D7E808420B87D21FE5B93D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5DC2EB03B591511AC2129C9B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 549FA47C792F26D4AA0A6EEB;
+			remoteInfo = SellerProfitStudio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A1FA0120F9F0108970600EE /* SamplePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamplePreset.swift; sourceTree = "<group>"; };
+		3A5140ABCE388E9306B27CC0 /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		459C84753D6FC3488B3B0091 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		47D3BEB9C40B4692D8798855 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		50CD95EBB601ABC9929E5D88 /* ProfitEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfitEngine.swift; sourceTree = "<group>"; };
+		837A54B9268E1F41B2FBEBC0 /* SavedScenariosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedScenariosView.swift; sourceTree = "<group>"; };
+		87B90D752E5AC6D386B15107 /* StudioComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioComponents.swift; sourceTree = "<group>"; };
+		88108FBE21D58AF5D18D83B0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8B451545FD75146C59053E77 /* SellerProfitStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SellerProfitStudioApp.swift; sourceTree = "<group>"; };
+		9E45884AEA71A56611A65B11 /* ScenarioStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenarioStore.swift; sourceTree = "<group>"; };
+		A434DF1F8FC63A21D67A392E /* SellerProfitStudio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SellerProfitStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A53350E5E6B31577277C59FB /* ComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonView.swift; sourceTree = "<group>"; };
+		A541836705D009CC94CB4E20 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		AA3B4A280245371F67E8C703 /* CalculatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorViewModel.swift; sourceTree = "<group>"; };
+		ACFB6454131D10666FD67A68 /* SellerProfitStudioTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SellerProfitStudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD6CEB9C84F32DD467A80859 /* Marketplace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Marketplace.swift; sourceTree = "<group>"; };
+		BE4F22B3EF2F45FE9618DA45 /* CalculatorInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorInput.swift; sourceTree = "<group>"; };
+		FDEF8A9D4D7B5E44D5078006 /* ProfitEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfitEngineTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06BD72F2F30387CB2F06D27E /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				9E45884AEA71A56611A65B11 /* ScenarioStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		5EEEB24F349862F5F4932895 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A434DF1F8FC63A21D67A392E /* SellerProfitStudio.app */,
+				ACFB6454131D10666FD67A68 /* SellerProfitStudioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		70105231601ACD1A8824795C /* SellerProfitStudioTests */ = {
+			isa = PBXGroup;
+			children = (
+				FDEF8A9D4D7B5E44D5078006 /* ProfitEngineTests.swift */,
+			);
+			path = SellerProfitStudioTests;
+			sourceTree = "<group>";
+		};
+		782C375B53A5B5E6B7293150 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				87B90D752E5AC6D386B15107 /* StudioComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		86A6895E73780A54E1C9EF45 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A541836705D009CC94CB4E20 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		A63739B806A32550887307E2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BE4F22B3EF2F45FE9618DA45 /* CalculatorInput.swift */,
+				BD6CEB9C84F32DD467A80859 /* Marketplace.swift */,
+				0A1FA0120F9F0108970600EE /* SamplePreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A7DFE7167C34421117A40788 = {
+			isa = PBXGroup;
+			children = (
+				F20B849970D4482337A94F41 /* SellerProfitStudio */,
+				70105231601ACD1A8824795C /* SellerProfitStudioTests */,
+				5EEEB24F349862F5F4932895 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D71FB405DB2FB9D44D198C96 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A5140ABCE388E9306B27CC0 /* CalculatorView.swift */,
+				A53350E5E6B31577277C59FB /* ComparisonView.swift */,
+				88108FBE21D58AF5D18D83B0 /* RootView.swift */,
+				837A54B9268E1F41B2FBEBC0 /* SavedScenariosView.swift */,
+				782C375B53A5B5E6B7293150 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E5E9F303F67569DDE3508BCC /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				50CD95EBB601ABC9929E5D88 /* ProfitEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		F175E57F51DCB59A4CDAD256 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA3B4A280245371F67E8C703 /* CalculatorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F20B849970D4482337A94F41 /* SellerProfitStudio */ = {
+			isa = PBXGroup;
+			children = (
+				47D3BEB9C40B4692D8798855 /* Assets.xcassets */,
+				459C84753D6FC3488B3B0091 /* Info.plist */,
+				8B451545FD75146C59053E77 /* SellerProfitStudioApp.swift */,
+				E5E9F303F67569DDE3508BCC /* Engine */,
+				A63739B806A32550887307E2 /* Models */,
+				06BD72F2F30387CB2F06D27E /* Persistence */,
+				86A6895E73780A54E1C9EF45 /* Theme */,
+				F175E57F51DCB59A4CDAD256 /* ViewModels */,
+				D71FB405DB2FB9D44D198C96 /* Views */,
+			);
+			path = SellerProfitStudio;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		549FA47C792F26D4AA0A6EEB /* SellerProfitStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E849BA4E8B3591B2F0E5D79A /* Build configuration list for PBXNativeTarget "SellerProfitStudio" */;
+			buildPhases = (
+				2A90C3E7812A33DF6A41498B /* Sources */,
+				24360E3A56D841349E63BE59 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SellerProfitStudio;
+			packageProductDependencies = (
+			);
+			productName = SellerProfitStudio;
+			productReference = A434DF1F8FC63A21D67A392E /* SellerProfitStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F172C8D23FAAD403397F190F /* SellerProfitStudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C28E1934D44916B5B6E1CE0 /* Build configuration list for PBXNativeTarget "SellerProfitStudioTests" */;
+			buildPhases = (
+				645A430C22981F87EDBC2ED0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A23062A52ECAA0797034D8A /* PBXTargetDependency */,
+			);
+			name = SellerProfitStudioTests;
+			packageProductDependencies = (
+			);
+			productName = SellerProfitStudioTests;
+			productReference = ACFB6454131D10666FD67A68 /* SellerProfitStudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5DC2EB03B591511AC2129C9B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 7E30FDB73CA7426630A2FB80 /* Build configuration list for PBXProject "SellerProfitStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A7DFE7167C34421117A40788;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5EEEB24F349862F5F4932895 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				549FA47C792F26D4AA0A6EEB /* SellerProfitStudio */,
+				F172C8D23FAAD403397F190F /* SellerProfitStudioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24360E3A56D841349E63BE59 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				303177AA80E03F73DE8F15D1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A90C3E7812A33DF6A41498B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57A6D66A85A2766ED12EE6E6 /* AppTheme.swift in Sources */,
+				803BDDF223E835399AE0CDF7 /* CalculatorInput.swift in Sources */,
+				6C7531C5D387374CCE33C552 /* CalculatorView.swift in Sources */,
+				8CB1B0F87C70973A85605C6F /* CalculatorViewModel.swift in Sources */,
+				81B4CF3A6E3C68D6987D6618 /* ComparisonView.swift in Sources */,
+				2F31CBB05D1CE6FE860E5BC0 /* Marketplace.swift in Sources */,
+				8643573DF791B180F06517E7 /* ProfitEngine.swift in Sources */,
+				2FFBDE0E859C95BDFE85C0AE /* RootView.swift in Sources */,
+				4AD288CAC5A0DB2935BAD997 /* SamplePreset.swift in Sources */,
+				4419CA386D03C5DD0E02CD21 /* SavedScenariosView.swift in Sources */,
+				69A90D8F6B4F261AD7689830 /* ScenarioStore.swift in Sources */,
+				4607B7D4B555EDFEDCC9C073 /* SellerProfitStudioApp.swift in Sources */,
+				68DFF2536BD3CAF5AC9BB0BA /* StudioComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		645A430C22981F87EDBC2ED0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1080399D5589EE0C3970884 /* ProfitEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8A23062A52ECAA0797034D8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 549FA47C792F26D4AA0A6EEB /* SellerProfitStudio */;
+			targetProxy = 48D7E808420B87D21FE5B93D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		297C1BACC306D6EA1F226187 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipistudio.SellerProfitStudioTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SellerProfitStudio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SellerProfitStudio";
+			};
+			name = Release;
+		};
+		54A4235F05D9FC2E5D2AD421 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SellerProfitStudio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Seller Profit Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipistudio.SellerProfitStudio;
+				PRODUCT_NAME = SellerProfitStudio;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6A8B32370748A4A34FBB3E49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		99A8AE4A0603FEB3A7085B5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipistudio.SellerProfitStudioTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SellerProfitStudio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SellerProfitStudio";
+			};
+			name = Debug;
+		};
+		9A93ABB5984494204A05DC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SellerProfitStudio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Seller Profit Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lipistudio.SellerProfitStudio;
+				PRODUCT_NAME = SellerProfitStudio;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E3C220542A5A38AF8F31F7E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6C28E1934D44916B5B6E1CE0 /* Build configuration list for PBXNativeTarget "SellerProfitStudioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99A8AE4A0603FEB3A7085B5F /* Debug */,
+				297C1BACC306D6EA1F226187 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7E30FDB73CA7426630A2FB80 /* Build configuration list for PBXProject "SellerProfitStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A8B32370748A4A34FBB3E49 /* Debug */,
+				E3C220542A5A38AF8F31F7E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E849BA4E8B3591B2F0E5D79A /* Build configuration list for PBXNativeTarget "SellerProfitStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A93ABB5984494204A05DC7C /* Debug */,
+				54A4235F05D9FC2E5D2AD421 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5DC2EB03B591511AC2129C9B /* Project object */;
+}
