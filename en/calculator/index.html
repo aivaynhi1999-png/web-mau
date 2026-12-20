@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Seller Profit &amp; Marketplace Fee Calculator (Amazon FBA, Etsy, eBay, Shopify, TikTok Shop) | Li Pi Studio</title>
+<meta name="description" content="Free online profit calculator for online sellers. Pick Amazon FBA, Etsy, eBay, Shopify or TikTok Shop fee presets and see net profit per unit, margin, ROI, total fees, landed cost, break-even ROAS and max CPA instantly.">
+<link rel="canonical" href="https://aivaynhi1999-png.github.io/web-mau/en/calculator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f5b6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Li Pi Studio">
+<meta property="og:title" content="Free Seller Profit &amp; Marketplace Fee Calculator">
+<meta property="og:description" content="See what you really keep per sale after product cost, shipping, labor and marketplace fees. Presets for Amazon FBA, Etsy, eBay, Shopify and TikTok Shop. Free, no sign-up.">
+<meta property="og:url" content="https://aivaynhi1999-png.github.io/web-mau/en/calculator/">
+<meta property="og:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Li Pi Studio – Free Seller Profit &amp; Marketplace Fee Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lipiDaiViet">
+<meta name="twitter:title" content="Free Seller Profit &amp; Marketplace Fee Calculator">
+<meta name="twitter:description" content="Net profit, margin, ROI, fees, break-even ROAS and max CPA per sale. Free, no sign-up.">
+<meta name="twitter:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5b6b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f8f6f1;--card:#fff;--ink:#1f2326;--muted:#454d52;--line:#d7dde0;--accent:#0f5b6b;--soft:#e6eef0;--good:#15703a;--bad:#b3261e;--warn:#8a5a00;--head:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:8px 12px;z-index:9}
+.skip:focus{left:8px}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:12px;padding-bottom:8px}
+.brand{font:700 1.25rem/1.1 var(--head);color:var(--ink);text-decoration:none}
+.brand small{display:block;font:600 .72rem/1.2 system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
+nav{flex:1 1 100%;overflow-x:auto}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--accent);text-decoration:underline}
+@media(min-width:860px){nav{flex:1 1 auto}}
+.hero{padding:30px 0 10px}
+.eyebrow{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(1.8rem,5vw,2.6rem)/1.15 var(--head);margin:.1em 0 .35em}
+h2{font:700 clamp(1.4rem,3.5vw,1.9rem)/1.2 var(--head);margin:.2em 0 .5em}
+h3{margin:0 0 6px;font-size:1.1rem}
+.lead{font-size:1.08rem;color:var(--muted);max-width:760px;margin:0 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.pills li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-weight:600;font-size:.9rem}
+section{padding:26px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc{display:grid;gap:18px;margin-top:14px}
+@media(min-width:900px){.calc{grid-template-columns:1.15fr .85fr;align-items:start}.results{position:sticky;top:14px}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel h2,.panel h3{margin-top:0}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.presets button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .92rem system-ui,sans-serif;cursor:pointer}
+.presets button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.presets button:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:10px;padding:9px 12px;margin:0 0 14px}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:700;padding:0;margin-bottom:8px;font-size:1rem}
+.grid{display:grid;gap:10px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:.88rem;font-weight:600;margin-bottom:3px}
+input[type=number],input[type=text]{width:100%;padding:9px 10px;border:1px solid #b9c3c7;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+.check{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:.92rem;margin-top:8px}
+.check input{margin-top:4px}
+details.fees{border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin-top:6px}
+details.fees summary{cursor:pointer;font-weight:600}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi.main{grid-column:1/-1;background:var(--soft)}
+.kpi span{display:block;font-size:.82rem;font-weight:600;color:var(--muted)}
+.kpi strong{display:block;font:700 1.45rem/1.2 var(--head);margin-top:2px}
+.kpi.main strong{font-size:2rem}
+.kpi small{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:12px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.status{margin:12px 0 0;font-weight:600}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent);line-height:1.2}
+.btn-main{background:var(--accent);color:#fff}
+.btn-ghost{background:#fff;color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cmp{overflow-x:auto}
+.cmp table{min-width:560px;background:#fff}
+.cmp th{background:var(--soft)}
+.yes::before{content:"✓ ";color:var(--good);font-weight:700}
+.no::before{content:"– ";color:var(--muted)}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:24px}
+.cta h2{color:#fff}
+.cta a.btn-main{background:#fff;color:var(--accent);border-color:#fff}
+.cta a.btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.cta a:not(.btn){color:#fff}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:700}
+.small{font-size:.88rem;color:var(--muted)}
+footer.site{padding:22px 0 30px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media print{.no-print,header.site nav{display:none}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://aivaynhi1999-png.github.io/web-mau/en/calculator/#app",
+      "name": "Free Seller Profit & Marketplace Fee Calculator",
+      "url": "https://aivaynhi1999-png.github.io/web-mau/en/calculator/",
+      "description": "Free online calculator that shows net profit per unit, profit margin, ROI, marketplace and payment fees, landed cost, break-even ROAS and max CPA for one product, with editable fee presets for Amazon FBA, Etsy, eBay, Shopify and TikTok Shop.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "publisher": {"@type": "Organization", "@id": "https://aivaynhi1999-png.github.io/web-mau/en/#organization", "name": "Li Pi Studio", "url": "https://aivaynhi1999-png.github.io/web-mau/en/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Li Pi Studio", "item": "https://aivaynhi1999-png.github.io/web-mau/en/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Profit Calculator", "item": "https://aivaynhi1999-png.github.io/web-mau/en/calculator/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How is net profit per unit calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Net profit per unit = revenue per unit (item price plus shipping charged to the buyer) minus landed cost per unit (product cost, inbound shipping and duties, packaging, your labor and the shipping or fulfillment fee you pay) minus all marketplace, payment and advertising costs per unit."}},
+        {"@type": "Question", "name": "What is break-even ROAS?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even ROAS is revenue per unit divided by the profit left before advertising. If it is 3.0, every 1 dollar of ad spend must bring in 3 dollars of revenue just to break even."}},
+        {"@type": "Question", "name": "Are the fee presets exact?", "acceptedAnswer": {"@type": "Answer", "text": "No. Presets are starting points based on publicly listed US fees and can change. Every fee field is editable, so enter the rates from your own seller statement."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to calculator</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/web-mau/en/">Li Pi Studio<small>Web tools &amp; seller calculators</small></a>
+<nav aria-label="Main menu"><ul>
+<li><a href="#calc">Calculator</a></li>
+<li><a href="#compare">Free vs. full kit</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="/web-mau/en/">Home</a></li>
+<li><a href="/web-mau/en/services/">All services</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<p class="eyebrow">Free tool · No sign-up · Runs in your browser</p>
+<h1>Free Seller Profit &amp; Marketplace Fee Calculator</h1>
+<p class="lead">Find out what you really keep from one sale after product cost, shipping, packaging, your own time, marketplace fees, payment processing and ads. Choose a platform preset, adjust any number, and the results update instantly.</p>
+<ul class="pills" aria-label="Supported platforms"><li>Amazon FBA</li><li>Etsy</li><li>eBay</li><li>Shopify</li><li>TikTok Shop</li><li>Custom fees</li></ul>
+</div>
+</section>
+
+<section id="calc" style="padding-top:8px">
+<div class="wrap">
+<div class="calc">
+<form class="panel" id="form" aria-labelledby="inputs-title" onsubmit="return false">
+<h2 id="inputs-title">1 · Your product</h2>
+<fieldset>
+<legend>Platform fee preset</legend>
+<div class="presets" id="presets" role="group" aria-label="Platform fee preset">
+<button type="button" data-preset="amazon" aria-pressed="false">Amazon FBA</button>
+<button type="button" data-preset="etsy" aria-pressed="true">Etsy (US)</button>
+<button type="button" data-preset="ebay" aria-pressed="false">eBay (US)</button>
+<button type="button" data-preset="shopify" aria-pressed="false">Shopify</button>
+<button type="button" data-preset="tiktok" aria-pressed="false">TikTok Shop (US)</button>
+<button type="button" data-preset="custom" aria-pressed="false">Custom</button>
+</div>
+<p class="note" id="presetNote"></p>
+</fieldset>
+
+<fieldset>
+<legend>Price &amp; order</legend>
+<div class="grid">
+<div><label for="price">Item selling price</label><input type="number" id="price" min="0" step="0.01" inputmode="decimal" value="24.00"></div>
+<div><label for="shipCharge">Shipping charged to buyer (per order)</label><input type="number" id="shipCharge" min="0" step="0.01" inputmode="decimal" value="0"></div>
+<div><label for="qty">Units per order</label><input type="number" id="qty" min="1" step="1" inputmode="numeric" value="1"></div>
+<div><label for="currency">Currency symbol</label><input type="text" id="currency" maxlength="4" value="$"></div>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>Your costs (per unit, unless noted)</legend>
+<div class="grid">
+<div><label for="product">Product / manufacturing cost</label><input type="number" id="product" min="0" step="0.01" inputmode="decimal" value="4.80"></div>
+<div><label for="inbound">Inbound shipping &amp; import duties</label><input type="number" id="inbound" min="0" step="0.01" inputmode="decimal" value="0"></div>
+<div><label for="pack">Packaging</label><input type="number" id="pack" min="0" step="0.01" inputmode="decimal" value="0.85"></div>
+<div><label for="minutes">Minutes of your labor</label><input type="number" id="minutes" min="0" step="1" inputmode="decimal" value="25"></div>
+<div><label for="wage">Your hourly wage</label><input type="number" id="wage" min="0" step="0.5" inputmode="decimal" value="18"></div>
+<div><label for="shipCost">Shipping label / FBA fulfillment fee (per order)</label><input type="number" id="shipCost" min="0" step="0.01" inputmode="decimal" value="5.40"></div>
+<div><label for="other">Other cost</label><input type="number" id="other" min="0" step="0.01" inputmode="decimal" value="0.30"></div>
+<div><label for="ads">Ad spend per unit sold (optional)</label><input type="number" id="ads" min="0" step="0.01" inputmode="decimal" value="0"></div>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>Fees</legend>
+<div class="grid">
+<div><label for="refPct">Marketplace / referral fee %</label><input type="number" id="refPct" min="0" step="0.01" inputmode="decimal" value="6.5"></div>
+<div><label for="procPct">Payment processing %</label><input type="number" id="procPct" min="0" step="0.01" inputmode="decimal" value="3"></div>
+<div><label for="procFixed">Fixed fee per order</label><input type="number" id="procFixed" min="0" step="0.01" inputmode="decimal" value="0.25"></div>
+<div><label for="listing">Listing / per-unit fee</label><input type="number" id="listing" min="0" step="0.01" inputmode="decimal" value="0.20"></div>
+</div>
+<label class="check"><input type="checkbox" id="onShip" checked> <span>Percentage fees also apply to the shipping the buyer pays</span></label>
+<details class="fees">
+<summary>More fees (optional)</summary>
+<div class="grid" style="margin-top:8px">
+<div><label for="extraPct">Other percentage fee % (e.g. offsite ads, regulatory, currency conversion)</label><input type="number" id="extraPct" min="0" step="0.01" inputmode="decimal" value="0"></div>
+<div><label for="taxPct">Sales tax / VAT included in the order total %</label><input type="number" id="taxPct" min="0" step="0.01" inputmode="decimal" value="0"></div>
+</div>
+<label class="check"><input type="checkbox" id="procOnTax" checked> <span>Payment processing also applies to sales tax / VAT</span></label>
+</details>
+</fieldset>
+<p class="small">The example loaded is the sample soy candle from our Seller Profit Studio kit. Replace the numbers with your own. Nothing you type is uploaded or saved.</p>
+</form>
+
+<div class="panel results" aria-live="polite" aria-labelledby="results-title">
+<h2 id="results-title">2 · Results per unit</h2>
+<div class="cards">
+<div class="kpi main"><span>Net profit per unit</span><strong id="rProfit">–</strong><small id="rProfitNote"></small></div>
+<div class="kpi"><span>Net profit margin</span><strong id="rMargin">–</strong><small>Profit ÷ revenue</small></div>
+<div class="kpi"><span>ROI</span><strong id="rRoi">–</strong><small>Profit ÷ (landed cost + fees + ads)</small></div>
+<div class="kpi"><span>Total marketplace &amp; payment fees</span><strong id="rFees">–</strong><small>Per unit</small></div>
+<div class="kpi"><span>Landed cost</span><strong id="rLanded">–</strong><small>Product, inbound, packaging, labor, shipping</small></div>
+<div class="kpi"><span>Break-even ROAS</span><strong id="rRoas">–</strong><small>Revenue ÷ profit before ads</small></div>
+<div class="kpi"><span>Max CPA</span><strong id="rCpa">–</strong><small>Most ad cost per unit before a loss</small></div>
+</div>
+<p class="status" id="rStatus"></p>
+<table aria-label="Breakdown per unit">
+<tbody>
+<tr><td>Revenue per unit (incl. shipping charged)</td><td class="num" id="bRevenue">–</td></tr>
+<tr><td>Landed cost per unit</td><td class="num" id="bLanded">–</td></tr>
+<tr><td id="bRefLabel">Marketplace / referral fee</td><td class="num" id="bRef">–</td></tr>
+<tr><td>Payment processing &amp; fixed fees</td><td class="num" id="bProc">–</td></tr>
+<tr><td>Listing / per-unit fee</td><td class="num" id="bList">–</td></tr>
+<tr><td>Other percentage fees</td><td class="num" id="bExtra">–</td></tr>
+<tr><td>Ad spend per unit</td><td class="num" id="bAds">–</td></tr>
+<tr><td><strong>Net profit per unit</strong></td><td class="num" id="bProfit"><strong>–</strong></td></tr>
+<tr><td>Break-even item price (profit = 0)</td><td class="num" id="bBE">–</td></tr>
+</tbody>
+</table>
+<div class="actions">
+<a class="btn btn-main" href="https://aivaynhi.gumroad.com/l/seller-profit-studio" target="_blank" rel="noopener">Get the Full Offline Kit — $24 one-time, no subscription</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="compare">
+<div class="wrap">
+<p class="eyebrow">Compare</p>
+<h2>Free Single-SKU Web Calculator vs. Full Seller Profit Studio ($24 one-time on Gumroad)</h2>
+<p class="lead">This free page checks one product at a time. Seller Profit Studio is an offline kit for pricing your whole product range, built for Etsy, handmade and small online shops.</p>
+<div class="cmp">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col">Free Single-SKU Web Calculator</th><th scope="col">Seller Profit Studio — $24 one-time</th></tr></thead>
+<tbody>
+<tr><th scope="row">Products calculated at once</th><td class="yes">One product (single SKU)</td><td class="yes">Product catalog: save many products and compare them side by side</td></tr>
+<tr><th scope="row">Fee presets</th><td class="yes">Amazon FBA, Etsy (US), eBay (US), Shopify, TikTok Shop (US), custom</td><td class="yes">Etsy with bank account in US, UK, Canada, Australia or Eurozone, plus own website; every fee editable</td></tr>
+<tr><th scope="row">Net profit, margin, fees, landed cost</th><td class="yes">Yes</td><td class="yes">Yes (profit per order, margin, visual breakdown of where each order goes)</td></tr>
+<tr><th scope="row">ROI, break-even ROAS, max CPA</th><td class="yes">Yes</td><td class="no">Not included (focus is pricing and profit)</td></tr>
+<tr><th scope="row">Your labor counted (minutes × hourly wage)</th><td class="yes">Yes</td><td class="yes">Yes, plus hourly earnings per product</td></tr>
+<tr><th scope="row">Materials</th><td class="yes">One combined product cost</td><td class="yes">Itemized materials list, add as many lines as you need</td></tr>
+<tr><th scope="row">Break-even price</th><td class="yes">Yes</td><td class="yes">Yes, plus price for a 20% margin, price for your target margin and a suggested charm price</td></tr>
+<tr><th scope="row">Discount &amp; sale planning</th><td class="no">Not included</td><td class="yes">Discount Simulator (5% to 50%), free-shipping and Offsite Ads checks</td></tr>
+<tr><th scope="row">Health check warnings</th><td class="yes">Loss / thin margin note</td><td class="yes">Plain-language warnings (losing money, below target, low hourly pay, free shipping, fees)</td></tr>
+<tr><th scope="row">Export</th><td class="no">Not included</td><td class="yes">CSV export, JSON backup &amp; restore, print / save as PDF</td></tr>
+<tr><th scope="row">Templates</th><td class="no">Not included</td><td class="yes">Product cost worksheet (CSV), 20-point pricing checklist, Etsy fee reference 2026</td></tr>
+<tr><th scope="row">Works offline, no account</th><td class="no">Needs the web page to load once</td><td class="yes">Single HTML file, works offline; your data stays in your browser</td></tr>
+<tr><th scope="row">Price</th><td>Free</td><td>$24 USD one-time, no subscription</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="upgrade">
+<div class="wrap">
+<div class="cta">
+<h2>Price your whole shop with confidence</h2>
+<p>Seller Profit Studio adds a product catalog, recommended prices for your target margin, hourly earnings, a discount and free-shipping simulator, CSV / PDF export, a cost worksheet, a 20-point pricing checklist and an Etsy fee reference. It is one HTML file you download and open in your browser — offline, no account.</p>
+<div class="actions">
+<a class="btn btn-main" href="https://aivaynhi.gumroad.com/l/seller-profit-studio" target="_blank" rel="noopener">Get the Full Offline Kit — $24 one-time, no subscription</a>
+<a class="btn btn-ghost" href="/web-mau/en/">Li Pi Studio home</a>
+<a class="btn btn-ghost" href="/web-mau/en/services/">All services &amp; toolkits</a>
+</div>
+<p class="small" style="color:#e6eef0;margin-top:12px">Checkout on Gumroad accepts cards and wallets (Visa, Mastercard, American Express, Apple Pay, Google Pay).</p>
+</div>
+</div>
+</section>
+
+<section class="alt faq" id="faq">
+<div class="wrap">
+<h2>Frequently asked questions</h2>
+<details open><summary>How is net profit per unit calculated?</summary><p>Revenue per unit = (item price × units + shipping charged to the buyer) ÷ units. From that we subtract the landed cost per unit (product cost, inbound shipping and duties, packaging, labor, your share of the shipping or fulfillment fee, and other costs) and all marketplace, payment, listing, other percentage fees and ad spend per unit.</p></details>
+<details><summary>What do ROI, break-even ROAS and max CPA mean?</summary><p><strong>ROI</strong> = net profit ÷ (landed cost + fees + ads). <strong>Break-even ROAS</strong> = revenue per unit ÷ profit before ads; if it is 3.0, each $1 of ads must bring $3 of revenue just to break even. <strong>Max CPA</strong> is the profit left before ads — the most you can spend on ads per unit sold without losing money.</p></details>
+<details><summary>Are the fee presets exact?</summary><p>No. Presets are starting points based on publicly listed US fees for each platform and can change by category, country, plan or promotion. Every fee field is editable — check your own seller statement and adjust. For Amazon FBA, enter your size-based fulfillment fee in the shipping / fulfillment field.</p></details>
+<details><summary>Is my data saved or uploaded?</summary><p>No. All calculations happen in your browser. Nothing is sent to a server and nothing is stored.</p></details>
+<p class="small">Planning tool only — not tax, accounting or legal advice. Income tax is not calculated.</p>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+<p><strong>Li Pi Studio</strong> · <a href="/web-mau/en/">Home</a> · <a href="/web-mau/en/services/">Services &amp; toolkits</a> · <a href="https://aivaynhi.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a> · <a href="mailto:aivaynhi1999@gmail.com">aivaynhi1999@gmail.com</a></p>
+<p>Fee presets are estimates for planning and may differ from your actual platform fees.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var PRESETS={
+ amazon:{ref:15,proc:0,fixed:0,listing:0,onShip:true,note:"Amazon FBA (US) starting point: 15% referral fee, the rate for many categories (some are 8% to 15% or tiered; many have a $0.30 minimum, not modeled here). Amazon has no separate payment processing fee. Enter your size-based FBA fulfillment fee in the shipping / fulfillment field. Storage and ad fees are not included."},
+ etsy:{ref:6.5,proc:3,fixed:0.25,listing:0.20,onShip:true,note:"Etsy (US bank account) starting point: 6.5% transaction fee, 3% + $0.25 payment processing, $0.20 listing fee per unit. Offsite Ads (15% or 12%) and regulatory fees can be added under “More fees”."},
+ ebay:{ref:13.6,proc:0,fixed:0.40,listing:0,onShip:true,note:"eBay (US, no Store) starting point: 13.6% final value fee for most categories, plus $0.40 per order ($0.30 on orders of $10 or less). Payment processing is included in the final value fee. Fees also apply to sales tax."},
+ shopify:{ref:0,proc:2.9,fixed:0.30,listing:0,onShip:true,note:"Shopify (US, Shopify Payments, Basic plan, online card) starting point: 2.9% + $0.30 per order. Other plans and countries differ; third-party payment providers can add a transaction fee. Monthly plan cost is not included."},
+ tiktok:{ref:6,proc:0,fixed:0,listing:0,onShip:true,note:"TikTok Shop (US) starting point: 6% referral fee for most categories (5% for some), which includes payment processing. Affiliate commissions and shipping fees are not included; add them under “More fees” or other cost."},
+ custom:{note:"Custom: type the fees from your own platform or payment statement."}
+};
+var $=function(id){return document.getElementById(id);};
+function num(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0;}
+function cur(){var c=$("currency").value.trim();return c||"$";}
+function money(v){if(!isFinite(v))return "–";var s=v<0?"−":"";return s+cur()+Math.abs(v).toFixed(2);}
+function pct(v){return isFinite(v)?(v*100).toFixed(1)+"%":"–";}
+function setText(id,t,cls){var e=$(id);e.textContent=t;if(cls!==undefined){e.classList.remove("pos","neg");if(cls)e.classList.add(cls);}}
+
+function calc(){
+ var qty=Math.max(1,Math.round(num("qty"))||1);
+ var price=num("price"), shipCh=num("shipCharge");
+ var order=price*qty+shipCh;
+ var tax=order*num("taxPct")/100;
+ var shipBase=$("onShip").checked?shipCh:0;
+ var refBase=price*qty+shipBase;
+ var procBase=price*qty+shipBase+($("procOnTax").checked?tax:0);
+ var ref=refBase*num("refPct")/100;
+ var proc=procBase*num("procPct")/100+num("procFixed");
+ var list=num("listing")*qty;
+ var extra=refBase*num("extraPct")/100;
+ var fees=ref+proc+list+extra;
+ var labor=num("minutes")/60*num("wage");
+ var landedUnit=num("product")+num("inbound")+num("pack")+labor+num("other")+num("shipCost")/qty;
+ var revUnit=order/qty;
+ var ads=num("ads");
+ var feesUnit=fees/qty;
+ var beforeAds=revUnit-landedUnit-feesUnit;
+ var profit=beforeAds-ads;
+ var invested=landedUnit+feesUnit+ads;
+ return {qty:qty,revUnit:revUnit,landedUnit:landedUnit,ref:ref/qty,proc:proc/qty,list:list/qty,extra:extra/qty,feesUnit:feesUnit,ads:ads,beforeAds:beforeAds,profit:profit,invested:invested,
+  margin:revUnit>0?profit/revUnit:NaN, roi:invested>0?profit/invested:NaN,
+  roas:beforeAds>0?revUnit/beforeAds:NaN,
+  // break-even item price: solve profit = 0 for price
+  be:(function(){
+    var pRef=num("refPct")/100, pProc=num("procPct")/100, pExtra=num("extraPct")/100, t=num("taxPct")/100;
+    var shipBaseU=($("onShip").checked?shipCh:0)/qty, shipU=shipCh/qty;
+    var fixedU=(num("procFixed")+num("shipCost"))/qty+num("listing");
+    var fixedCosts=landedUnit-num("shipCost")/qty+fixedU+ads;
+    // revenue = price + shipU ; fees depend on price
+    var procTaxFactor=($("procOnTax").checked?t:0);
+    var coef=1 - pRef - pExtra - pProc*(1+procTaxFactor);
+    var konst=fixedCosts - shipU + (pRef+pExtra)*shipBaseU + pProc*(shipBaseU + procTaxFactor*shipU);
+    return coef>0?konst/coef:NaN;
+  })()};
+}
+function render(){
+ var r=calc();
+ var cls=r.profit>0?"pos":(r.profit<0?"neg":"");
+ setText("rProfit",money(r.profit),cls);
+ setText("rProfitNote",r.qty>1?"Order of "+r.qty+" units: "+money(r.profit*r.qty)+" total":"After all costs, fees and ads");
+ setText("rMargin",pct(r.margin),cls);
+ setText("rRoi",pct(r.roi),cls);
+ setText("rFees",money(r.feesUnit));
+ setText("rLanded",money(r.landedUnit));
+ setText("rRoas",isFinite(r.roas)?r.roas.toFixed(2)+"x":"n/a");
+ setText("rCpa",money(r.beforeAds),r.beforeAds>0?"pos":"neg");
+ setText("bRevenue",money(r.revUnit));
+ setText("bLanded","−"+money(r.landedUnit));
+ setText("bRef","−"+money(r.ref));
+ setText("bProc","−"+money(r.proc));
+ setText("bList","−"+money(r.list));
+ setText("bExtra","−"+money(r.extra));
+ setText("bAds","−"+money(r.ads));
+ $("bProfit").innerHTML="";var b=document.createElement("strong");b.textContent=money(r.profit);b.className=cls;$("bProfit").appendChild(b);
+ setText("bBE",isFinite(r.be)&&r.be>=0?money(r.be):"n/a");
+ var st=$("rStatus");
+ if(r.revUnit<=0){st.textContent="Enter an item price to see results.";st.className="status";}
+ else if(r.profit<0){st.textContent="This sale loses money. Raise the price, cut costs, or lower fees and ads.";st.className="status neg";}
+ else if(r.margin<0.15){st.textContent="Thin margin: under 15%. Small fee or cost changes could turn this into a loss.";st.className="status";}
+ else{st.textContent="This sale is profitable with the numbers entered.";st.className="status pos";}
+}
+function applyPreset(name){
+ var p=PRESETS[name];if(!p)return;
+ if(name!=="custom"){
+  $("refPct").value=p.ref;$("procPct").value=p.proc;$("procFixed").value=p.fixed;$("listing").value=p.listing;$("onShip").checked=p.onShip;
+  $("extraPct").value=0;
+ }
+ $("presetNote").textContent=p.note;
+ var bs=document.querySelectorAll("#presets button");
+ for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-preset")===name?"true":"false");}
+ render();
+}
+document.getElementById("presets").addEventListener("click",function(e){var b=e.target.closest("button[data-preset]");if(b)applyPreset(b.getAttribute("data-preset"));});
+document.getElementById("form").addEventListener("input",render);
+$("presetNote").textContent=PRESETS.etsy.note;
+render();
+window.__calc=calc;
+})();
+</script>
+</body>
+</html>
