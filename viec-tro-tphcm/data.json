@@ -1,7 +1,7 @@
 {
   "phien_ban": 2,
   "tieu_de": "Trạm Lọc Việc Làm Thời Vụ & Phổ Thông TP.HCM",
-  "cap_nhat": "02:42 21/12/2026 (ICT)",
+  "cap_nhat": "02:45 21/12/2026 (ICT)",
   "lien_he_tram": {
     "ten": "Li Pi Studio",
     "zalo": "0964390179",
@@ -478,6 +478,30 @@
       "updated_at": "21/12/2026"
     },
     {
+      "id": "viec-136431218",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "1 PG NHÂN VIÊN PG SAMPLING QUẬN 7",
+      "quan": "Quận 7",
+      "muc_luong": "250.000₫/ngày",
+      "luong_so": 250000,
+      "don_vi": "ngay",
+      "nhom": "quan",
+      "thoi_gian": "⏰ Ca làm: 14:00 - 21:00",
+      "the": [
+        "khong_thu_phi"
+      ],
+      "mo_ta": "FEDDY TUYỂN DỤNG - PG SAMPLING CHẢ LỤA G & WYN Việc cuối tuần, chạy đến Tết! Địa điểm: LOTTE Mart Quận 7, TP.HCM Thời gian: Thứ 7 & Chủ Nhật, từ nay đến Tết ⏰ Ca làm: 14:00 - 21:00 Thu nhập: 250.000đ/ca (7 tiếng) Số lượng: 01 PG Công việc: - Mời khách dùng thử chả lụa G & WYN. - Giới thiệu, tư vấn bán hàng - Giữ quầy…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "Chợ Tốt – Việc Làm Tốt",
+      "source_url": "https://www.vieclamtot.com/136431218.htm",
+      "source_title": "1 PG NHÂN VIÊN PG SAMPLING QUẬN 7",
+      "company": "",
+      "nguon_dang_luc": "11:14 16/12/2026 (ICT)",
+      "updated_at": "21/12/2026"
+    },
+    {
       "id": "viec-134634075",
       "loai": "viec",
       "is_sample": false,
@@ -836,27 +860,28 @@
       "updated_at": "21/12/2026"
     },
     {
-      "id": "viec-136383214",
+      "id": "viec-136382861",
       "loai": "viec",
       "is_sample": false,
-      "tieu_de": "[KO CẦN KN] 100 NV ĐÓNG GÓI HỒ CHÍ MINH",
+      "tieu_de": "[KO CẦN KN] NHÂN VIÊN THỜI VỤ BÌNH CHÁNH",
       "quan": "Bình Chánh",
-      "muc_luong": "Đến 550.000₫/ngày",
-      "luong_so": 480000,
+      "muc_luong": "Đến 510.000₫/ngày",
+      "luong_so": 450000,
       "don_vi": "ngay",
       "nhom": "kho",
-      "thoi_gian": "07h–19h: 480Ka | 12/12 – 13/12",
+      "thoi_gian": "Ca 01: 08h–21h (nghỉ 90 phút): 510",
       "the": [
-        "khong_kinh_nghiem"
+        "khong_kinh_nghiem",
+        "khong_thu_phi"
       ],
-      "mo_ta": "KHO HALOCOM – HỒ CHÍ MINH | TUYỂN 100 NA.M/N.Ữ THỜI VỤ Thời gian: 11/12 – 13/12 Lư/ơ/ng nhận l/i/ề/n s/a/u c/a Công việ/c: Đ.óng gói h.àng hoá nước giặt PHỤ KHO – N.A.M/N.Ữ Từ ngày 11.12 - 13.12 * 07h–19h: 480Ka | 12/12 – 13/12 * 13h–01h: 500Ka | 12/12 – 13/12 * 19h–07h: 550Ka | 11/12 – 13/12 (Các ca nghỉ 1 tiếng) Kho…",
+      "mo_ta": "THANH TOÁN SAU CA BOXME LÊ MINH XUÂN – TUYỂN N/A/M/N/Ữ THỜI VỤ Thời gian: 11.12 đến 14/12 (4 ngày) Chi tiết: Đ.óng gói h.àng hoá mỹ phẩm, tã, sữa Ca 01: 08h–21h (nghỉ 90 phút): 510 Ca 02: 21h–07h (nghỉ 60 phút): 450 Địa điểm: Kho BOXME K,C,N Lê Minh Xuân 3, gần cầu Bà Lát, Bình Chánh, HCM. Liên hệ z,l: (xem số liên hệ…",
       "phone": "",
       "lien_he": "",
       "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/136383214.htm",
-      "source_title": "[KO CẦN KN] 100 NV ĐÓNG GÓI HỒ CHÍ MINH",
+      "source_url": "https://www.vieclamtot.com/136382861.htm",
+      "source_title": "[KO CẦN KN] NHÂN VIÊN THỜI VỤ BÌNH CHÁNH",
       "company": "",
-      "nguon_dang_luc": "02:38 14/12/2026 (ICT)",
+      "nguon_dang_luc": "01:53 14/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     }
   ]
