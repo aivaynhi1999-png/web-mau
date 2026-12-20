@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI API Cost Calculator: Compare LLM Token Prices &amp; Routing Savings | Li Pi Studio</title>
+<meta name="description" content="Free AI API cost calculator. Estimate monthly and yearly LLM API costs across OpenAI, Claude, Gemini, DeepSeek, Groq and Grok models, edit any token price, and see how much smart routing between a cheap and a flagship model can save.">
+<link rel="canonical" href="https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f5b6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Li Pi Studio">
+<meta property="og:title" content="Free AI API Cost Calculator">
+<meta property="og:description" content="Compare monthly LLM API costs across popular models, edit any token price, and estimate savings from routing traffic between models. Free, no sign-up.">
+<meta property="og:url" content="https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/">
+<meta property="og:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Li Pi Studio – Free AI API Cost Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lipiDaiViet">
+<meta name="twitter:title" content="Free AI API Cost Calculator">
+<meta name="twitter:description" content="Monthly and yearly LLM API cost comparison, editable token prices and routing savings. Free, no sign-up.">
+<meta name="twitter:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5b6b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f8f6f1;--card:#fff;--ink:#1f2326;--muted:#454d52;--line:#d7dde0;--accent:#0f5b6b;--soft:#e6eef0;--good:#15703a;--bad:#b3261e;--warn:#8a5a00;--head:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:8px 12px;z-index:9}
+.skip:focus{left:8px}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:12px;padding-bottom:8px}
+.brand{font:700 1.25rem/1.1 var(--head);color:var(--ink);text-decoration:none}
+.brand small{display:block;font:600 .72rem/1.2 system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
+nav{flex:1 1 100%;overflow-x:auto}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--accent);text-decoration:underline}
+@media(min-width:860px){nav{flex:1 1 auto}}
+.hero{padding:30px 0 10px}
+.eyebrow{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(1.8rem,5vw,2.6rem)/1.15 var(--head);margin:.1em 0 .35em}
+h2{font:700 clamp(1.4rem,3.5vw,1.9rem)/1.2 var(--head);margin:.2em 0 .5em}
+h3{margin:0 0 6px;font-size:1.1rem}
+.lead{font-size:1.08rem;color:var(--muted);max-width:760px;margin:0 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.pills li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-weight:600;font-size:.9rem}
+section{padding:26px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc{display:grid;gap:18px;margin-top:14px}
+@media(min-width:900px){.calc{grid-template-columns:1.15fr .85fr;align-items:start}.results{position:sticky;top:14px}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel h2,.panel h3{margin-top:0}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.presets button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .92rem system-ui,sans-serif;cursor:pointer}
+.presets button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.presets button:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:10px;padding:9px 12px;margin:0 0 14px}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:700;padding:0;margin-bottom:8px;font-size:1rem}
+.grid{display:grid;gap:10px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:.88rem;font-weight:600;margin-bottom:3px}
+input[type=number],input[type=text]{width:100%;padding:9px 10px;border:1px solid #b9c3c7;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+.check{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:.92rem;margin-top:8px}
+.check input{margin-top:4px}
+details.fees{border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin-top:6px}
+details.fees summary{cursor:pointer;font-weight:600}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi.main{grid-column:1/-1;background:var(--soft)}
+.kpi span{display:block;font-size:.82rem;font-weight:600;color:var(--muted)}
+.kpi strong{display:block;font:700 1.45rem/1.2 var(--head);margin-top:2px}
+.kpi.main strong{font-size:2rem}
+.kpi small{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:12px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.status{margin:12px 0 0;font-weight:600}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent);line-height:1.2}
+.btn-main{background:var(--accent);color:#fff}
+.btn-ghost{background:#fff;color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cmp{overflow-x:auto}
+.cmp table{min-width:560px;background:#fff}
+.cmp th{background:var(--soft)}
+.yes::before{content:"✓ ";color:var(--good);font-weight:700}
+.no::before{content:"– ";color:var(--muted)}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:24px}
+.cta h2{color:#fff}
+.cta a.btn-main{background:#fff;color:var(--accent);border-color:#fff}
+.cta a.btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.cta a:not(.btn){color:#fff}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:700}
+.small{font-size:.88rem;color:var(--muted)}
+footer.site{padding:22px 0 30px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media print{.no-print,header.site nav{display:none}}
+</style>
+<style>
+.slider-row{display:grid;grid-template-columns:1fr 130px;gap:6px 12px;align-items:center;margin-bottom:12px}
+.slider-row label{margin:0}
+.slider-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent);margin:0}
+@media(max-width:480px){.slider-row{grid-template-columns:1fr 110px}}
+.tbl input[type=number]{width:84px;padding:5px 6px;font-size:.9rem;text-align:right}
+.tbl input[type=text]{width:150px;padding:5px 6px;font-size:.9rem}
+.tbl td,.tbl th{vertical-align:middle}
+.tbl .model small{display:block;color:var(--muted);font-weight:400;font-size:.76rem}
+.tbl tr.best td{background:#eaf6ee}
+.tbl tr.custom td{background:#fffaf0}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--good);color:#fff;margin-left:6px;vertical-align:middle}
+.cmp table.tbl{min-width:980px}
+.rm{border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 8px;cursor:pointer;font-size:.85rem}
+.route{display:grid;gap:14px}
+@media(min-width:760px){.route{grid-template-columns:1fr 1fr}}
+select{width:100%;padding:9px 10px;border:1px solid #b9c3c7;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+.toast{font-size:.9rem;color:var(--good);font-weight:600;align-self:center}
+.sources li{margin-bottom:4px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/#app",
+      "name": "Free AI API Cost Calculator",
+      "url": "https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/",
+      "description": "Free browser calculator that estimates the cost per 1,000 requests, monthly cost and yearly cost of LLM API workloads across popular models, with editable token prices, prompt-cache assumptions and a smart routing savings estimator.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "publisher": {"@type": "Organization", "@id": "https://aivaynhi1999-png.github.io/web-mau/en/#organization", "name": "Li Pi Studio", "url": "https://aivaynhi1999-png.github.io/web-mau/en/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Li Pi Studio", "item": "https://aivaynhi1999-png.github.io/web-mau/en/"},
+        {"@type": "ListItem", "position": 2, "name": "Free AI API Cost Calculator", "item": "https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How is the monthly AI API cost calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Cost per request = (input tokens x (1 - cache hit rate) x input price + input tokens x cache hit rate x cached input price + output tokens x output price) / 1,000,000. Monthly cost = cost per request x requests per day x days per month."}},
+        {"@type": "Question", "name": "Are the default model prices exact?", "acceptedAnswer": {"@type": "Answer", "text": "They are editable reference rates copied from each provider's public pricing page on December 20, 2026. Prices change often, so verify on the provider docs before billing and edit any rate in the table."}},
+        {"@type": "Question", "name": "What does the smart routing estimator do?", "acceptedAnswer": {"@type": "Answer", "text": "It splits your traffic between a lower-cost model and a flagship model, for example 80% and 20%, and compares the blended monthly and yearly cost with sending 100% of traffic to the flagship model."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to calculator</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/web-mau/en/">Li Pi Studio<small>Web tools &amp; calculators</small></a>
+<nav aria-label="Main menu"><ul>
+<li><a href="#calc">Calculator</a></li>
+<li><a href="#routing">Routing savings</a></li>
+<li><a href="#compare">Free vs. kit</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="/web-mau/en/calculator/">Seller profit calculator</a></li>
+<li><a href="/web-mau/en/">Home</a></li>
+<li><a href="/web-mau/en/services/">All services</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<p class="eyebrow">Free tool · No sign-up · Runs in your browser</p>
+<h1>Free AI API Cost Calculator</h1>
+<p class="lead">Estimate what your AI feature will cost per month across popular LLM APIs. Pick a workload, adjust tokens, volume and prompt caching, edit any price, and compare models side by side. Then test how much routing part of your traffic to a cheaper model could save.</p>
+<ul class="pills" aria-label="Providers covered"><li>OpenAI</li><li>Anthropic Claude</li><li>Google Gemini</li><li>DeepSeek</li><li>Groq</li><li>xAI Grok</li><li>Your own rates</li></ul>
+</div>
+</section>
+
+<section id="calc" style="padding-top:8px">
+<div class="wrap">
+<div class="calc">
+<form class="panel" id="form" aria-labelledby="inputs-title" onsubmit="return false">
+<h2 id="inputs-title">1 · Your workload</h2>
+<fieldset>
+<legend>Workload preset</legend>
+<div class="presets" id="presets" role="group" aria-label="Workload preset">
+<button type="button" data-preset="support" aria-pressed="true">Support Chatbot</button>
+<button type="button" data-preset="coding" aria-pressed="false">Coding Assistant</button>
+<button type="button" data-preset="summary" aria-pressed="false">Document Summarizer</button>
+<button type="button" data-preset="agent" aria-pressed="false">High-Volume Agent Loop</button>
+<button type="button" data-preset="custom" aria-pressed="false">Custom</button>
+</div>
+<p class="note" id="presetNote"></p>
+</fieldset>
+
+<fieldset>
+<legend>Tokens &amp; volume</legend>
+<div class="slider-row"><label for="inTok">Average input tokens per request</label><input type="number" id="inTok" min="0" step="1" inputmode="numeric" value="1500"><input type="range" id="inTokR" min="0" max="50000" step="100" value="1500" aria-label="Average input tokens per request (slider)"></div>
+<div class="slider-row"><label for="outTok">Average output tokens per request</label><input type="number" id="outTok" min="0" step="1" inputmode="numeric" value="300"><input type="range" id="outTokR" min="0" max="10000" step="50" value="300" aria-label="Average output tokens per request (slider)"></div>
+<div class="slider-row"><label for="reqDay">Requests per day</label><input type="number" id="reqDay" min="0" step="1" inputmode="numeric" value="2000"><input type="range" id="reqDayR" min="0" max="100000" step="100" value="2000" aria-label="Requests per day (slider)"></div>
+<div class="slider-row"><label for="cacheHit">Prompt-cache hit rate (% of input tokens served from cache)</label><input type="number" id="cacheHit" min="0" max="100" step="1" inputmode="numeric" value="30"><input type="range" id="cacheHitR" min="0" max="100" step="1" value="30" aria-label="Prompt-cache hit rate (slider)"></div>
+<div class="grid">
+<div><label for="daysMonth">Days per month</label><input type="number" id="daysMonth" min="1" max="31" step="1" inputmode="numeric" value="30"></div>
+<div><label for="baseline">Savings compared with</label><select id="baseline"><option value="max">Most expensive model</option></select></div>
+</div>
+<p class="small" id="volumeNote" style="margin-bottom:0"></p>
+</fieldset>
+</form>
+
+<div class="panel results" aria-live="polite">
+<h2>2 · Quick results</h2>
+<div class="cards">
+<div class="kpi main"><span>Lowest monthly cost</span><strong id="kBest">–</strong><small id="kBestModel"></small></div>
+<div class="kpi"><span>Highest monthly cost</span><strong id="kWorst">–</strong><small id="kWorstModel"></small></div>
+<div class="kpi"><span>Requests per month</span><strong id="kReqs">–</strong><small id="kTokens"></small></div>
+</div>
+<p class="status" id="status"></p>
+<div class="actions no-print">
+<button type="button" class="btn btn-ghost" id="copyBtn" style="cursor:pointer">Copy summary</button>
+<button type="button" class="btn btn-ghost" id="csvBtn" style="cursor:pointer">Export CSV</button>
+<span class="toast" id="toast" role="status"></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="table">
+<div class="wrap">
+<h2>3 · Model comparison (sorted by monthly cost)</h2>
+<p class="small">Rates are editable reference rates in USD per 1 million tokens, copied from each provider's public pricing page on December 20, 2026. <strong>Rates editable — verify on provider docs before billing.</strong> Edit any input, cached or output rate to use your own or negotiated price. Add your own model with the button below.</p>
+<div class="cmp">
+<table class="tbl" id="cmpTable">
+<thead><tr>
+<th scope="col">Model</th>
+<th scope="col" class="num">Input $/1M</th>
+<th scope="col" class="num">Cached input $/1M</th>
+<th scope="col" class="num">Output $/1M</th>
+<th scope="col" class="num">Cost / 1,000 requests</th>
+<th scope="col" class="num">Monthly cost</th>
+<th scope="col" class="num">Yearly cost</th>
+<th scope="col" class="num" id="saveHead">Savings vs most expensive</th>
+<th scope="col"><span class="skip">Remove</span></th>
+</tr></thead>
+<tbody id="cmpBody"></tbody>
+</table>
+</div>
+<div class="actions no-print">
+<button type="button" class="btn btn-ghost" id="addBtn" style="cursor:pointer">+ Add custom model</button>
+<button type="button" class="btn btn-ghost" id="resetBtn" style="cursor:pointer">Reset rates to reference</button>
+</div>
+<details class="fees" style="margin-top:14px"><summary>Rate notes &amp; sources (checked December 20, 2026)</summary>
+<ul class="small sources">
+<li>OpenAI (GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna): Standard tier, short context. <a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener">developers.openai.com/api/docs/pricing</a></li>
+<li>Anthropic (Claude Opus 5.5, Sonnet 5.5, Haiku 5.5): base input and cache-hit prices; cache writes cost more and are not modeled. Haiku 5.5 rates are for prompts up to 100,000 tokens. <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener">platform.claude.com pricing</a></li>
+<li>Google Gemini (Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.5 Flash-Lite): Standard paid tier; output includes thinking tokens. Gemini 3.8 Flash is listed at $0.75 / $3.75 through December 31, 2026 and $1.50 / $7.50 from January 1, 2027. <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">ai.google.dev pricing</a></li>
+<li>DeepSeek (V4 Pro, Flash): off-peak rates; peak hours cost 2x. Input uses the cache-miss price. <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener">api-docs.deepseek.com pricing</a></li>
+<li>Groq (GPT-OSS 120B, Qwen3.8 27B preview): no cached-input rate is listed, so cached input is billed at the normal input rate here. <a href="https://console.groq.com/docs/models" target="_blank" rel="noopener">console.groq.com/docs/models</a></li>
+<li>xAI (Grok 4.7): short context; prompts of 200,000+ tokens are billed at higher long-context rates. <a href="https://docs.x.ai/developers/pricing" target="_blank" rel="noopener">docs.x.ai pricing</a></li>
+</ul>
+<p class="small">Not included: batch or priority tiers, long-context surcharges, cache storage or cache-write fees, reasoning tokens beyond your output estimate, tool calls, web search fees, taxes and currency conversion.</p>
+</details>
+</div>
+</section>
+
+<section id="routing">
+<div class="wrap">
+<h2>4 · Smart routing savings estimator</h2>
+<p class="lead">Many apps send easy requests to a fast, low-cost model and only hard requests to a flagship model. Choose both models and the traffic split to see the blended cost and the savings versus sending everything to the flagship.</p>
+<div class="route">
+<div class="panel">
+<div class="grid">
+<div><label for="rCheap">Lower-cost model</label><select id="rCheap"></select></div>
+<div><label for="rFlag">Flagship model</label><select id="rFlag"></select></div>
+</div>
+<div class="slider-row" style="margin-top:12px"><label for="rShare">Share of requests sent to the lower-cost model (%)</label><input type="number" id="rShare" min="0" max="100" step="1" inputmode="numeric" value="80"><input type="range" id="rShareR" min="0" max="100" step="1" value="80" aria-label="Share sent to the lower-cost model (slider)"></div>
+<p class="small" id="rSplit" style="margin:0"></p>
+</div>
+<div class="panel" aria-live="polite">
+<div class="cards">
+<div class="kpi main"><span>Monthly savings vs 100% flagship</span><strong id="rSaveM">–</strong><small id="rSavePct"></small></div>
+<div class="kpi"><span>Yearly savings</span><strong id="rSaveY">–</strong></div>
+<div class="kpi"><span>Blended monthly cost</span><strong id="rBlend">–</strong><small id="rFlagCost"></small></div>
+</div>
+<p class="status" id="rStatus"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="compare">
+<div class="wrap">
+<h2>Free Web Calculator vs. AI API Cost &amp; Multi-Provider Routing Kit</h2>
+<p class="lead">The free calculator answers “what will this workload cost?”. The kit is for teams that need to plan several features, price a SaaS product around API costs, and build a fallback router.</p>
+<div class="cmp">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col">Free AI API Cost Calculator</th><th scope="col">AI API Cost &amp; Multi-Provider Routing Kit</th></tr></thead>
+<tbody>
+<tr><th scope="row">Compare models by cost per 1,000 requests, month and year</th><td class="yes">Yes, up to 15 reference models plus custom models</td><td class="yes">Yes, inside an offline workbench</td></tr>
+<tr><th scope="row">Editable token prices and prompt-cache hit rate</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Two-model routing savings estimate</th><td class="yes">Yes</td><td class="yes">Yes, plus a 3-tier routing simulator</td></tr>
+<tr><th scope="row">Plan several product features at once</th><td class="no">One workload at a time</td><td class="yes">Multi-feature token budget planner for up to 10 features</td></tr>
+<tr><th scope="row">SaaS pricing and gross margin</th><td class="no">Not included</td><td class="yes">API cost per user vs subscription price, margin and break-even users</td></tr>
+<tr><th scope="row">Save and reload projects</th><td class="no">Not included</td><td class="yes">Save / load JSON project files</td></tr>
+<tr><th scope="row">Router code</th><td class="no">Not included</td><td class="yes">Python multi-provider fallback router with caching, retries, daily caps and offline tests</td></tr>
+<tr><th scope="row">Pricing template</th><td class="no">Not included</td><td class="yes">Spreadsheet-ready CSV with reference rates and a formulas guide</td></tr>
+<tr><th scope="row">Export</th><td class="yes">Copy summary and CSV export</td><td class="yes">CSV report export</td></tr>
+<tr><th scope="row">Works offline</th><td class="no">Needs the web page to load once</td><td class="yes">Single HTML workbench plus Python files; your data stays on your computer</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="upgrade">
+<div class="wrap">
+<div class="cta">
+<h2>Plan AI costs across features, pricing and providers</h2>
+<p>The <strong>AI API Cost &amp; Multi-Provider Routing Kit</strong> adds an offline workbench with a multi-feature token budget planner, a SaaS pricing and gross-margin calculator, a 3-tier routing simulator, JSON save/load and CSV reports, plus a documented Python fallback router starter and a pricing spreadsheet template.</p>
+<div class="actions">
+<a class="btn btn-main" href="https://aivaynhi.gumroad.com/" target="_blank" rel="noopener">See the AI API Cost &amp; Routing Kit on Gumroad</a>
+<a class="btn btn-ghost" href="/web-mau/en/calculator/">Free seller profit calculator</a>
+<a class="btn btn-ghost" href="/web-mau/en/services/">All services &amp; toolkits</a>
+</div>
+<p class="small" style="color:#e6eef0;margin-top:12px">Checkout on Gumroad accepts cards and wallets (Visa, Mastercard, American Express, Apple Pay, Google Pay).</p>
+</div>
+</div>
+</section>
+
+<section class="alt faq" id="faq">
+<div class="wrap">
+<h2>Frequently asked questions</h2>
+<details open><summary>How is the monthly AI API cost calculated?</summary><p>Cost per request = [input tokens × (1 − cache hit rate) × input price + input tokens × cache hit rate × cached input price + output tokens × output price] ÷ 1,000,000. Monthly cost = cost per request × requests per day × days per month. Yearly cost = monthly cost × 12.</p></details>
+<details><summary>Are the default model prices exact?</summary><p>No. They are editable reference rates copied from each provider's public pricing page on December 20, 2026, using standard tiers and short-context prices. Providers change prices, offer batch or priority tiers and add long-context surcharges. Verify on the provider docs before billing, and edit any rate directly in the table.</p></details>
+<details><summary>What does the smart routing estimator do?</summary><p>It splits your traffic between a lower-cost model and a flagship model, for example 80% and 20%, and compares the blended monthly and yearly cost with sending 100% of traffic to the flagship model. It does not judge answer quality, so test quality on your own prompts.</p></details>
+<details><summary>Is my data saved or uploaded?</summary><p>No. All calculations happen in your browser. Nothing is sent to a server.</p></details>
+<p class="small">Planning tool only. Model names are trademarks of their respective owners; Li Pi Studio is not affiliated with any model provider.</p>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+<p><strong>Li Pi Studio</strong> · <a href="/web-mau/en/">Home</a> · <a href="/web-mau/en/services/">Services &amp; toolkits</a> · <a href="/web-mau/en/calculator/">Seller profit calculator</a> · <a href="https://aivaynhi.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a> · <a href="mailto:aivaynhi1999@gmail.com">aivaynhi1999@gmail.com</a></p>
+<p>Reference rates are estimates for planning and may differ from your actual provider bill.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var MODELS=[{"id": "gpt-6.3-astra", "provider": "OpenAI", "name": "GPT-6.3 Astra", "input": 8, "cached": 0.4, "output": 40, "note": "Standard tier, short context (up to 272K input tokens)."}, {"id": "gpt-6.2-sol", "provider": "OpenAI", "name": "GPT-6.2 Sol", "input": 2, "cached": 0.1, "output": 10, "note": "Standard tier, short context."}, {"id": "gpt-6.1-terra", "provider": "OpenAI", "name": "GPT-6.1 Terra", "input": 1, "cached": 0.05, "output": 5, "note": "Standard tier, short context."}, {"id": "gpt-6-luna", "provider": "OpenAI", "name": "GPT-6 Luna", "input": 0.1, "cached": 0.01, "output": 0.5, "note": "Standard tier, short context."}, {"id": "claude-opus-5.5", "provider": "Anthropic", "name": "Claude Opus 5.5", "input": 4, "cached": 0.2, "output": 20, "note": "Base input; cache hits. Cache writes cost more and are not modeled."}, {"id": "claude-sonnet-5.5", "provider": "Anthropic", "name": "Claude Sonnet 5.5", "input": 2, "cached": 0.1, "output": 10, "note": "Base input; cache hits. Cache writes not modeled."}, {"id": "claude-haiku-5.5", "provider": "Anthropic", "name": "Claude Haiku 5.5", "input": 0.1, "cached": 0.01, "output": 0.5, "note": "Prompts up to 100,000 tokens; over 100K: $0.50 in / $2.50 out / $0.05 cached."}, {"id": "gemini-4-carbon", "provider": "Google", "name": "Gemini 4 Carbon", "input": 4, "cached": 0.2, "output": 20, "note": "Standard paid tier; output includes thinking tokens."}, {"id": "gemini-3.8-flash", "provider": "Google", "name": "Gemini 3.8 Flash", "input": 0.75, "cached": 0.075, "output": 3.75, "note": "Standard paid tier through Dec 31, 2026; page says $1.50 / $7.50 / $0.15 from Jan 1, 2027."}, {"id": "gemini-3.5-flash-lite", "provider": "Google", "name": "Gemini 3.5 Flash-Lite", "input": 0.3, "cached": 0.03, "output": 2.5, "note": "Standard paid tier, text input."}, {"id": "deepseek-v4-pro", "provider": "DeepSeek", "name": "DeepSeek V4 Pro", "input": 0.66, "cached": 0.022, "output": 1.98, "note": "Off-peak rates (peak is 2x: $1.32 / $0.044 / $3.96). Input = cache miss."}, {"id": "deepseek-flash", "provider": "DeepSeek", "name": "DeepSeek Flash (V4.1)", "input": 0.15, "cached": 0.003, "output": 0.6, "note": "Off-peak rates (peak is 2x: $0.30 / $0.006 / $1.20). Input = cache miss."}, {"id": "groq-gpt-oss-120b", "provider": "Groq", "name": "GPT-OSS 120B on Groq", "input": 0.33, "cached": null, "output": 0.71, "note": "No cached-input rate listed; cached input is billed at the input rate here."}, {"id": "groq-qwen3.8-27b", "provider": "Groq", "name": "Qwen3.8 27B on Groq", "input": 0.8, "cached": null, "output": 4, "note": "Preview model. No cached-input rate listed."}, {"id": "grok-4.7", "provider": "xAI", "name": "Grok 4.7", "input": 2, "cached": 0.5, "output": 6, "note": "Short context; prompts of 200K+ tokens: $4.00 / $1.00 / $12.00."}];
+var PRESETS={
+ support:{inTok:1500,outTok:300,reqDay:2000,cache:30,note:"Support Chatbot example: about 1,500 input tokens (system prompt, help-center context and conversation) and 300 output tokens per reply, 2,000 replies a day, 30% of input served from cache. Adjust to your logs."},
+ coding:{inTok:6000,outTok:1200,reqDay:400,cache:50,note:"Coding Assistant example: about 6,000 input tokens of code context and 1,200 output tokens per request, 400 requests a day, 50% cache hits on repeated context."},
+ summary:{inTok:20000,outTok:800,reqDay:300,cache:0,note:"Document Summarizer example: about 20,000 input tokens per document and 800 output tokens per summary, 300 documents a day, usually little caching."},
+ agent:{inTok:4000,outTok:600,reqDay:50000,cache:60,note:"High-Volume Agent Loop example: about 4,000 input tokens and 600 output tokens per model call, 50,000 calls a day across many agent steps, 60% cache hits. Agent loops can multiply calls per task."},
+ custom:{note:"Custom: enter the token counts and volume from your own usage logs or provider dashboard."}
+};
+var state={models:[], customCount:0};
+var $=function(id){return document.getElementById(id);};
+function num(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0;}
+function money(v){if(!isFinite(v))return "–";var a=Math.abs(v);var d=a>=100?2:(a>=1?2:(a>=0.01?4:6));if(a===0)d=2;return (v<0?"−":"")+"$"+a.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});}
+function intf(v){return Math.round(v).toLocaleString("en-US");}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+
+function cloneDefaults(){return MODELS.map(function(m){return {id:m.id,provider:m.provider,name:m.name,note:m.note,input:m.input,cached:m.cached===null?m.input:m.cached,output:m.output,custom:false};});}
+
+function workload(){
+ var hit=Math.min(100,num("cacheHit"))/100;
+ return {inTok:num("inTok"),outTok:num("outTok"),reqDay:num("reqDay"),days:Math.max(1,num("daysMonth")||30),hit:hit};
+}
+function costPerReq(m,w){
+ return (w.inTok*(1-w.hit)*m.input + w.inTok*w.hit*m.cached + w.outTok*m.output)/1e6;
+}
+function compute(){
+ var w=workload();
+ var reqMonth=w.reqDay*w.days;
+ var rows=state.models.map(function(m){var c=costPerReq(m,w);return {m:m,per1k:c*1000,month:c*reqMonth,year:c*reqMonth*12};});
+ rows.sort(function(a,b){return a.month-b.month;});
+ var baseId=$("baseline").value;
+ var base=null;
+ if(baseId!=="max"){for(var i=0;i<rows.length;i++){if(rows[i].m.id===baseId)base=rows[i];}}
+ if(!base){base=rows.length?rows[rows.length-1]:null;}
+ rows.forEach(function(r){r.save=(base&&base.month>0)?(base.month-r.month)/base.month*100:0;});
+ return {w:w,reqMonth:reqMonth,rows:rows,base:base,baseIsMax:(baseId==="max"||!base||base===rows[rows.length-1])&&baseId==="max"};
+}
+
+function renderTable(res){
+ var tb=$("cmpBody");
+ var focused=document.activeElement;
+ var fid=focused&&focused.getAttribute?focused.getAttribute("data-key"):null;
+ var selS=focused&&focused.selectionStart;
+ tb.innerHTML="";
+ res.rows.forEach(function(r,idx){
+  var m=r.m;var tr=document.createElement("tr");
+  if(idx===0&&res.rows.length>1)tr.className="best";
+  if(m.custom)tr.className=(tr.className?tr.className+" ":"")+"custom";
+  var nameCell=m.custom?'<input type="text" data-key="name:'+m.id+'" value="'+esc(m.name)+'" aria-label="Custom model name">':'<strong>'+esc(m.name)+'</strong>'+(idx===0&&res.rows.length>1?'<span class="badge">Lowest</span>':'')+'<small>'+esc(m.provider)+' · '+esc(m.note)+'</small>';
+  function rateInput(field,val){return '<input type="number" min="0" step="0.001" inputmode="decimal" data-key="'+field+':'+m.id+'" value="'+val+'" aria-label="'+esc(m.name)+' '+field+' price per 1M tokens">';}
+  tr.innerHTML='<td class="model">'+nameCell+'</td>'+
+   '<td class="num">'+rateInput("input",m.input)+'</td>'+
+   '<td class="num">'+rateInput("cached",m.cached)+'</td>'+
+   '<td class="num">'+rateInput("output",m.output)+'</td>'+
+   '<td class="num" data-col="per1k">'+money(r.per1k)+'</td>'+
+   '<td class="num" data-col="month"><strong>'+money(r.month)+'</strong></td>'+
+   '<td class="num" data-col="year">'+money(r.year)+'</td>'+
+   '<td class="num" data-col="save">'+r.save.toFixed(1)+'%</td>'+
+   '<td>'+(m.custom?'<button type="button" class="rm" data-remove="'+m.id+'" aria-label="Remove '+esc(m.name)+'">✕</button>':'')+'</td>';
+  tb.appendChild(tr);
+ });
+ if(fid){var el=tb.querySelector('[data-key="'+fid.replace(/"/g,'')+'"]');if(el){el.focus();try{if(selS!==null&&el.type==="text")el.setSelectionRange(selS,selS);}catch(e){}}}
+ $("saveHead").textContent=$("baseline").value==="max"||!res.base?"Savings vs most expensive":"Savings vs "+res.base.m.name;
+}
+
+function fillSelects(){
+ var ids=state.models.map(function(m){return m.id;});
+ ["baseline","rCheap","rFlag"].forEach(function(sid){
+  var s=$(sid);var cur=s.value;
+  var first=sid==="baseline"?'<option value="max">Most expensive model</option>':'';
+  s.innerHTML=first+state.models.map(function(m){return '<option value="'+esc(m.id)+'">'+esc(m.name)+'</option>';}).join("");
+  if(cur&&(cur==="max"&&sid==="baseline"||ids.indexOf(cur)>=0))s.value=cur;
+ });
+}
+
+function byId(id){for(var i=0;i<state.models.length;i++){if(state.models[i].id===id)return state.models[i];}return null;}
+
+function route(res){
+ var w=res.w;var cheap=byId($("rCheap").value)||state.models[0];var flag=byId($("rFlag").value)||state.models[0];
+ var share=Math.min(100,num("rShare"))/100;
+ var cm=costPerReq(cheap,w)*res.reqMonth, fm=costPerReq(flag,w)*res.reqMonth;
+ var blend=share*cm+(1-share)*fm;
+ var save=fm-blend;
+ return {cheap:cheap,flag:flag,share:share,cheapM:cm,flagM:fm,blend:blend,saveM:save,saveY:save*12,pct:fm>0?save/fm*100:0};
+}
+
+var last=null;
+function render(){
+ var res=compute();last=res;
+ renderTable(res);
+ var rows=res.rows;
+ if(rows.length){
+  $("kBest").textContent=money(rows[0].month);$("kBestModel").textContent=rows[0].m.name+" per month";
+  $("kWorst").textContent=money(rows[rows.length-1].month);$("kWorstModel").textContent=rows[rows.length-1].m.name+" per month";
+ }
+ $("kReqs").textContent=intf(res.reqMonth);
+ $("kTokens").textContent=intf(res.w.inTok)+" in + "+intf(res.w.outTok)+" out tokens per request, "+Math.round(res.w.hit*100)+"% cache hits";
+ $("volumeNote").textContent="About "+intf(res.reqMonth)+" requests per month ("+intf(res.w.reqDay)+" per day × "+res.w.days+" days).";
+ var st=$("status");
+ if(res.reqMonth<=0||(res.w.inTok+res.w.outTok)<=0){st.textContent="Enter tokens per request and requests per day to see costs.";st.className="status";}
+ else if(rows.length>1){var d=rows[rows.length-1].month-rows[0].month;st.textContent="For this workload, "+rows[0].m.name+" costs "+money(rows[0].month)+" a month, "+money(d)+" less than "+rows[rows.length-1].m.name+". Compare quality on your own prompts before switching.";st.className="status";}
+ else{st.textContent="";}
+ var rt=route(res);
+ $("rSaveM").textContent=money(rt.saveM);
+ $("rSavePct").textContent=rt.pct.toFixed(1)+"% lower than 100% "+rt.flag.name;
+ $("rSaveY").textContent=money(rt.saveY);
+ $("rBlend").textContent=money(rt.blend);
+ $("rFlagCost").textContent="vs "+money(rt.flagM)+" per month for 100% "+rt.flag.name;
+ $("rSplit").textContent=Math.round(rt.share*100)+"% of requests on "+rt.cheap.name+" + "+Math.round((1-rt.share)*100)+"% on "+rt.flag.name+".";
+ var rs=$("rStatus");
+ if(rt.saveM<0){rs.textContent="The “lower-cost” model is more expensive for this workload, so this split costs more than 100% flagship. Pick a cheaper model.";rs.className="status neg";}
+ else{rs.textContent="Routing saves about "+money(rt.saveM)+" per month ("+money(rt.saveY)+" per year) compared with 100% "+rt.flag.name+".";rs.className="status pos";}
+}
+
+function csvCell(v){v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
+function buildCSV(){
+ var res=compute();var rt=route(res);var w=res.w;
+ var lines=[];
+ lines.push(["AI API cost estimate (Li Pi Studio free calculator)","https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/"].map(csvCell).join(","));
+ lines.push(["Input tokens/request",w.inTok,"Output tokens/request",w.outTok,"Requests/day",w.reqDay,"Days/month",w.days,"Cache hit %",Math.round(w.hit*100)].map(csvCell).join(","));
+ lines.push(["Rates: editable reference rates, verify on provider docs before billing"].map(csvCell).join(","));
+ lines.push("");
+ lines.push(["Model","Provider","Input $/1M","Cached input $/1M","Output $/1M","Cost per 1,000 requests (USD)","Monthly cost (USD)","Yearly cost (USD)","Savings %"].map(csvCell).join(","));
+ res.rows.forEach(function(r){lines.push([r.m.name,r.m.provider,r.m.input,r.m.cached,r.m.output,r.per1k.toFixed(4),r.month.toFixed(2),r.year.toFixed(2),r.save.toFixed(1)].map(csvCell).join(","));});
+ lines.push("");
+ lines.push(["Smart routing","Lower-cost model",rt.cheap.name,"Share %",Math.round(rt.share*100),"Flagship model",rt.flag.name].map(csvCell).join(","));
+ lines.push(["Blended monthly (USD)",rt.blend.toFixed(2),"100% flagship monthly (USD)",rt.flagM.toFixed(2),"Monthly savings (USD)",rt.saveM.toFixed(2),"Yearly savings (USD)",rt.saveY.toFixed(2)].map(csvCell).join(","));
+ return lines.join("\n")+"\n";
+}
+function buildSummary(){
+ var res=compute();var rt=route(res);var w=res.w;
+ var out=["AI API cost estimate (Li Pi Studio free calculator)","Workload: "+intf(w.inTok)+" input + "+intf(w.outTok)+" output tokens/request, "+intf(w.reqDay)+" requests/day, "+w.days+" days/month, "+Math.round(w.hit*100)+"% cache hits ("+intf(res.reqMonth)+" requests/month)",""];
+ res.rows.forEach(function(r){out.push("- "+r.m.name+": "+money(r.month)+"/month, "+money(r.year)+"/year, "+money(r.per1k)+" per 1,000 requests, "+r.save.toFixed(1)+"% savings");});
+ out.push("");
+ out.push("Smart routing: "+Math.round(rt.share*100)+"% "+rt.cheap.name+" + "+Math.round((1-rt.share)*100)+"% "+rt.flag.name+" = "+money(rt.blend)+"/month vs "+money(rt.flagM)+"/month for 100% "+rt.flag.name+" (saves "+money(rt.saveM)+"/month, "+money(rt.saveY)+"/year).");
+ out.push("Rates are editable reference rates — verify on provider docs before billing.");
+ out.push("https://aivaynhi1999-png.github.io/web-mau/en/ai-cost-calculator/");
+ return out.join("\n");
+}
+function toast(t){$("toast").textContent=t;setTimeout(function(){if($("toast").textContent===t)$("toast").textContent="";},2500);}
+
+function applyPreset(name){
+ var p=PRESETS[name];if(!p)return;
+ if(name!=="custom"){
+  $("inTok").value=p.inTok;$("outTok").value=p.outTok;$("reqDay").value=p.reqDay;$("cacheHit").value=p.cache;
+  syncSliders();
+ }
+ $("presetNote").textContent=p.note;
+ var bs=document.querySelectorAll("#presets button");
+ for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-preset")===name?"true":"false");}
+ render();
+}
+function markCustom(){var bs=document.querySelectorAll("#presets button");for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-preset")==="custom"?"true":"false");}$("presetNote").textContent=PRESETS.custom.note;}
+function syncSliders(){["inTok","outTok","reqDay","cacheHit","rShare"].forEach(function(id){var r=$(id+"R");var v=parseFloat($(id).value)||0;r.value=Math.min(parseFloat(r.max),Math.max(0,v));});}
+
+document.getElementById("presets").addEventListener("click",function(e){var b=e.target.closest("button[data-preset]");if(b)applyPreset(b.getAttribute("data-preset"));});
+$("form").addEventListener("input",function(e){
+ var t=e.target;if(!t.id)return;
+ if(/R$/.test(t.id)){var base=t.id.slice(0,-1);if($(base))$(base).value=t.value;}
+ else if($(t.id+"R")){syncSliders();}
+ if(t.id!=="baseline"&&t.id!=="daysMonth")markCustomIfPresetValueChanged();
+ render();
+});
+function markCustomIfPresetValueChanged(){
+ var active=document.querySelector('#presets button[aria-pressed="true"]');
+ if(!active)return;var n=active.getAttribute("data-preset");if(n==="custom")return;
+ var p=PRESETS[n];
+ if(num("inTok")!==p.inTok||num("outTok")!==p.outTok||num("reqDay")!==p.reqDay||num("cacheHit")!==p.cache)markCustom();
+}
+$("baseline").addEventListener("change",render);
+$("cmpBody").addEventListener("input",function(e){
+ var k=e.target.getAttribute("data-key");if(!k)return;
+ var parts=k.split(":");var m=byId(parts[1]);if(!m)return;
+ if(parts[0]==="name"){m.name=e.target.value;fillSelects();return;}
+ var v=parseFloat(e.target.value);m[parts[0]]=isFinite(v)&&v>0?v:0;
+ // update numbers without rebuilding inputs (keeps focus)
+ var res=compute();last=res;
+ var trs=$("cmpBody").querySelectorAll("tr");
+ // re-render table to keep sort order, preserving focus
+ render();
+});
+$("cmpBody").addEventListener("click",function(e){
+ var id=e.target.getAttribute("data-remove");if(!id)return;
+ state.models=state.models.filter(function(m){return m.id!==id;});
+ fillSelects();render();
+});
+$("addBtn").addEventListener("click",function(){
+ state.customCount++;
+ state.models.push({id:"custom-"+state.customCount,provider:"Custom",name:"My model "+state.customCount,note:"",input:1,cached:0.1,output:3,custom:true});
+ fillSelects();render();
+ var el=$("cmpBody").querySelector('[data-key="name:custom-'+state.customCount+'"]');if(el)el.focus();
+});
+$("resetBtn").addEventListener("click",function(){var customs=state.models.filter(function(m){return m.custom;});state.models=cloneDefaults().concat(customs);fillSelects();render();});
+["rCheap","rFlag"].forEach(function(id){$(id).addEventListener("change",render);});
+$("rShare").addEventListener("input",function(){syncSliders();render();});
+$("rShareR").addEventListener("input",function(){$("rShare").value=this.value;render();});
+$("csvBtn").addEventListener("click",function(){
+ try{var blob=new Blob([buildCSV()],{type:"text/csv;charset=utf-8"});var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="ai-api-cost-estimate.csv";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);toast("CSV downloaded");}
+ catch(err){toast("CSV export is not available in this browser");}
+});
+$("copyBtn").addEventListener("click",function(){
+ var txt=buildSummary();
+ function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.left="-9999px";document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){}ta.remove();toast(ok?"Summary copied":"Copy failed — use Export CSV");}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast("Summary copied");},fallback);}else{fallback();}
+});
+
+state.models=cloneDefaults();
+fillSelects();
+// default routing picks: a low-cost model and a flagship
+if(byId("gpt-6-luna"))$("rCheap").value="gpt-6-luna";
+if(byId("gpt-6.3-astra"))$("rFlag").value="gpt-6.3-astra";
+$("presetNote").textContent=PRESETS.support.note;
+syncSliders();
+render();
+window.__aiCalc={compute:compute,route:function(){return route(compute());},csv:buildCSV,summary:buildSummary,state:state};
+})();
+</script>
+</body>
+</html>
