@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Crypto Perp Risk, Position Size &amp; Fee/Funding Calculator | Li Pi Studio</title>
+<meta name="description" content="Free crypto perpetual futures position size and risk calculator. Size trades strictly to your target % risk after OKX, Binance, Bybit or Hyperliquid fees, slippage and 8h funding drag. See true break-even price, net R-multiple and consecutive-loss drawdown survival.">
+<link rel="canonical" href="https://aivaynhi1999-png.github.io/web-mau/en/perp-risk-calculator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f5b6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Li Pi Studio">
+<meta property="og:title" content="Free Crypto Perp Risk, Position Size &amp; Fee/Funding Calculator">
+<meta property="og:description" content="Calculate exact fee-adjusted position size, true break-even price, funding drag, net R-multiple and drawdown survival for crypto perpetual futures. Free, no sign-up.">
+<meta property="og:url" content="https://aivaynhi1999-png.github.io/web-mau/en/perp-risk-calculator/">
+<meta property="og:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Li Pi Studio – Free Crypto Perp Risk &amp; Position Size Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lipiDaiViet">
+<meta name="twitter:title" content="Free Crypto Perp Risk &amp; Position Size Calculator">
+<meta name="twitter:description" content="Fee-adjusted position sizing, true break-even price, funding drag and drawdown survival for OKX, Binance, Bybit &amp; Hyperliquid perps. Free, no sign-up.">
+<meta name="twitter:image" content="https://aivaynhi1999-png.github.io/web-mau/en/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5b6b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f8f6f1;--card:#fff;--ink:#1f2326;--muted:#454d52;--line:#d7dde0;--accent:#0f5b6b;--soft:#e6eef0;--good:#15703a;--bad:#b3261e;--warn:#8a5a00;--head:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:8px 12px;z-index:9}
+.skip:focus{left:8px}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:12px;padding-bottom:8px}
+.brand{font:700 1.25rem/1.1 var(--head);color:var(--ink);text-decoration:none}
+.brand small{display:block;font:600 .72rem/1.2 system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
+nav{flex:1 1 100%;overflow-x:auto}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--accent);text-decoration:underline}
+@media(min-width:860px){nav{flex:1 1 auto}}
+.hero{padding:30px 0 10px}
+.eyebrow{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(1.8rem,5vw,2.55rem)/1.15 var(--head);margin:.1em 0 .35em}
+h2{font:700 clamp(1.35rem,3.5vw,1.85rem)/1.2 var(--head);margin:.2em 0 .5em}
+h3{margin:0 0 8px;font-size:1.08rem}
+.lead{font-size:1.06rem;color:var(--muted);max-width:780px;margin:0 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.pills li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-weight:600;font-size:.88rem}
+section{padding:26px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc{display:grid;gap:18px;margin-top:14px}
+@media(min-width:900px){.calc{grid-template-columns:1.05fr .95fr;align-items:start}.results{position:sticky;top:14px}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel h2,.panel h3{margin-top:0}
+.presets,.seg{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.presets button,.seg button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 13px;font:600 .9rem system-ui,sans-serif;cursor:pointer}
+.presets button[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.presets button:focus-visible,.seg button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.note{font-size:.88rem;color:var(--muted);background:var(--soft);border-radius:10px;padding:9px 12px;margin:0 0 14px}
+.alert{border-radius:12px;padding:11px 13px;margin:12px 0 0;font-size:.9rem;font-weight:600;border:1px solid transparent}
+.alert.good{background:#eaf6ee;border-color:#b7dfc4;color:var(--good)}
+.alert.warn{background:#fff7e6;border-color:#f0cf85;color:var(--warn)}
+.alert.bad{background:#fdecea;border-color:#f2b8b5;color:var(--bad)}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:700;padding:0;margin-bottom:8px;font-size:1rem}
+.grid{display:grid;gap:10px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:.86rem;font-weight:600;margin-bottom:3px}
+input[type=number],input[type=text],select{width:100%;padding:9px 10px;border:1px solid #b9c3c7;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi.main{grid-column:1/-1;background:var(--soft)}
+.kpi span{display:block;font-size:.8rem;font-weight:600;color:var(--muted)}
+.kpi strong{display:block;font:700 1.38rem/1.2 var(--head);margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi.main strong{font-size:1.85rem}
+.kpi small{display:block;font-size:.78rem;color:var(--muted);margin-top:3px}
+.badge{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px}
+.badge.good{background:#eaf6ee;color:var(--good);border:1px solid #b7dfc4}
+.badge.warn{background:#fff7e6;color:var(--warn);border:1px solid #f0cf85}
+.badge.bad{background:#fdecea;color:var(--bad);border:1px solid #f2b8b5}
+.pos{color:var(--good)}.neg{color:var(--bad)}.warn-txt{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:.91rem;margin-top:10px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{background:var(--soft);font-weight:700}
+.cmp{overflow-x:auto}
+.cmp table{min-width:460px;background:#fff}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent);line-height:1.2;cursor:pointer;font-size:.95rem}
+.btn-main{background:var(--accent);color:#fff}
+.btn-ghost{background:#fff;color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cta{background:var(--accent);color:#fff;border-radius:18px;padding:24px}
+.cta h2{color:#fff}
+.cta a.btn-main{background:#fff;color:var(--accent);border-color:#fff}
+.cta a.btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.cta a:not(.btn){color:#fff}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:700}
+.small{font-size:.87rem;color:var(--muted)}
+footer.site{padding:22px 0 30px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media print{.no-print,header.site nav{display:none}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://aivaynhi1999-png.github.io/web-mau/en/perp-risk-calculator/#app",
+      "name": "Free Crypto Perp Risk, Position Size & Fee/Funding Calculator",
+      "url": "https://aivaynhi1999-png.github.io/web-mau/en/perp-risk-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free browser-based crypto perpetual futures risk calculator. Computes exact fee-adjusted position size, effective leverage, true break-even price, funding drag, net R-multiple and consecutive-loss drawdown survival.",
+      "creator": { "@type": "Organization", "name": "Li Pi Studio", "url": "https://aivaynhi1999-png.github.io/web-mau/en/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Li Pi Studio", "item": "https://aivaynhi1999-png.github.io/web-mau/en/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Perp Risk Calculator", "item": "https://aivaynhi1999-png.github.io/web-mau/en/perp-risk-calculator/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="/web-mau/en/">Li Pi Studio<small>Web tools &amp; digital kits</small></a>
+    <nav aria-label="Main menu"><ul>
+      <li><a href="/web-mau/en/">Home</a></li>
+      <li><a href="/web-mau/en/services/">Services &amp; toolkits</a></li>
+      <li><a href="/web-mau/en/calculator/">Seller profit calculator</a></li>
+      <li><a href="/web-mau/en/ai-cost-calculator/">AI cost calculator</a></li>
+      <li><a href="/web-mau/en/perp-risk-calculator/" aria-current="page">Perp risk calculator</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <p class="eyebrow">Free Trading Risk Tool · Runs 100% in your browser</p>
+    <h1>Crypto Perp Risk, Position Size &amp; Fee/Funding Calculator</h1>
+    <p class="lead">Most position sizers ignore fees, slippage and 8-hour funding — so a "1% risk" stop-out actually costs 1.15%–1.35%. Size your perpetual futures trade strictly to your target risk <strong>after</strong> round-trip friction, check your true break-even price, and see how a losing streak hits your equity.</p>
+    <ul class="pills">
+      <li>OKX · Binance · Bybit · Hyperliquid presets</li>
+      <li>Fee- &amp; slippage-adjusted sizing</li>
+      <li>8h funding drag &amp; true break-even</li>
+      <li>Drawdown survival table</li>
+    </ul>
+  </div>
+
+  <section aria-labelledby="calc-heading">
+    <div class="wrap">
+      <h2 id="calc-heading" class="skip">Interactive Position Size &amp; Friction Calculator</h2>
+      <div class="calc">
+        <div class="panel">
+          <h3>1. Exchange Fee Preset (Tier-0 / VIP0 Defaults)</h3>
+          <div class="presets" role="group" aria-label="Exchange presets" id="exchangePresets">
+            <button type="button" data-ex="okx" aria-pressed="true">OKX Perp</button>
+            <button type="button" data-ex="binance" aria-pressed="false">Binance Futures</button>
+            <button type="button" data-ex="bybit" aria-pressed="false">Bybit Perp</button>
+            <button type="button" data-ex="hyperliquid" aria-pressed="false">Hyperliquid Perp</button>
+            <button type="button" data-ex="custom" aria-pressed="false">Custom</button>
+          </div>
+          <p class="note" id="presetNote">OKX Perp standard Tier-0/VIP0 editable defaults: Maker 0.020% · Taker 0.050%. Always verify your own VIP tier on your exchange.</p>
+
+          <fieldset>
+            <legend>2. Account &amp; Direction</legend>
+            <div class="seg" role="group" aria-label="Trade direction" id="dirToggle">
+              <button type="button" data-dir="long" aria-pressed="true">Long</button>
+              <button type="button" data-dir="short" aria-pressed="false">Short</button>
+            </div>
+            <div class="grid">
+              <div>
+                <label for="equity">Account equity (USD)</label>
+                <input id="equity" type="number" min="1" step="any" value="1000">
+              </div>
+              <div>
+                <label for="riskPct">Risk per trade (%)</label>
+                <input id="riskPct" type="number" min="0.05" max="100" step="0.1" value="1.0">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Trade Levels</legend>
+            <div class="grid">
+              <div>
+                <label for="entry">Entry price (USD)</label>
+                <input id="entry" type="number" min="0.000001" step="any" value="100">
+              </div>
+              <div>
+                <label for="stop">Stop-loss price (USD)</label>
+                <input id="stop" type="number" min="0.000001" step="any" value="96">
+              </div>
+              <div>
+                <label for="tp">Take-profit price (USD)</label>
+                <input id="tp" type="number" min="0.000001" step="any" value="108">
+              </div>
+              <div>
+                <label for="orderType">Order execution type</label>
+                <select id="orderType">
+                  <option value="taker" selected>Taker (Market / Stop-Market)</option>
+                  <option value="maker">Maker (Limit / Post-Only)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. Fees, Slippage &amp; Funding Drag</legend>
+            <div class="grid">
+              <div>
+                <label for="makerFee">Maker fee per side (%)</label>
+                <input id="makerFee" type="number" min="0" max="5" step="0.005" value="0.020">
+              </div>
+              <div>
+                <label for="takerFee">Taker fee per side (%)</label>
+                <input id="takerFee" type="number" min="0" max="5" step="0.005" value="0.050">
+              </div>
+              <div>
+                <label for="slippage">Est. slippage per side (%)</label>
+                <input id="slippage" type="number" min="0" max="5" step="0.005" value="0.030">
+              </div>
+              <div>
+                <label for="holdHours">Expected hold duration (hours)</label>
+                <input id="holdHours" type="number" min="0" max="720" step="1" value="24">
+              </div>
+              <div>
+                <label for="funding8h">8h funding rate (%)</label>
+                <input id="funding8h" type="number" min="-5" max="5" step="0.005" value="0.010">
+              </div>
+              <div style="display:flex;align-items:flex-end">
+                <button type="button" class="btn btn-ghost" id="resetBtn" style="width:100%;padding:9px 12px">Reset defaults</button>
+              </div>
+            </div>
+            <p class="small" style="margin:8px 0 0">Positive 8h funding means Longs pay Shorts; negative funding means Shorts pay Longs. Funding drag is pro-rated as <code>hold_hours / 8</code> intervals.</p>
+          </fieldset>
+        </div>
+
+        <div class="panel results" aria-live="polite">
+          <h3>Live Risk &amp; Friction Output</h3>
+          <div id="validationBox" class="alert bad" style="display:none"></div>
+
+          <div class="cards" id="kpiCards">
+            <div class="kpi main">
+              <span>Exact Position Size (strictly capped at target risk)</span>
+              <strong id="outNotional">$244.80</strong>
+              <small id="outCoins">2.4480 coins · Target max stop-out loss: $10.00 (1.00% of equity)</small>
+            </div>
+            <div class="kpi">
+              <span>Effective Leverage</span>
+              <strong id="outLev">0.24x</strong>
+              <small id="outLevBadge"><span class="badge good">Conservative (&le; 3x)</span></small>
+            </div>
+            <div class="kpi">
+              <span>True Break-Even Price</span>
+              <strong id="outBe">$100.19</strong>
+              <small id="outBeDiff">+0.19% from entry after friction</small>
+            </div>
+            <div class="kpi">
+              <span>Round-Trip Friction (at TP)</span>
+              <strong id="outFriction">$0.48</strong>
+              <small id="outFrictionPct">0.05% of equity · 4.8% of 1R</small>
+            </div>
+            <div class="kpi">
+              <span>Net Profit at TP (after friction)</span>
+              <strong id="outNetTp" class="pos">+$19.10</strong>
+              <small id="outNetR">Net +1.91R (Gross 2.00R)</small>
+            </div>
+          </div>
+
+          <div id="realityBox" class="alert good" style="margin-top:12px"></div>
+
+          <table aria-label="Friction breakdown">
+            <thead>
+              <tr><th>Cost Component</th><th class="num">USD</th><th class="num">% of 1R</th></tr>
+            </thead>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+
+          <p class="small" style="margin-top:12px">Stop-out sizing includes entry fee + slippage, exit fee + slippage at stop, and positive funding drag so an adverse stop-out stays within your target % risk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="dd-heading">
+    <div class="wrap">
+      <h2 id="dd-heading">Consecutive Loss Drawdown Survival Table</h2>
+      <p class="lead">Even a profitable strategy experiences 5–8 losing trades in a row. Here is what happens to your <strong id="ddEquityLabel">$1,000.00</strong> account at <strong id="ddRiskLabel">1.00%</strong> risk per trade (compounded):</p>
+      <div class="cmp">
+        <table>
+          <thead>
+            <tr>
+              <th>Losing Streak</th>
+              <th class="num">Equity Remaining</th>
+              <th class="num">Total Drawdown</th>
+              <th class="num">Gain Needed to Recover</th>
+              <th>Survival Note</th>
+            </tr>
+          </thead>
+          <tbody id="ddBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="kit-heading">
+    <div class="wrap">
+      <div class="cta">
+        <p class="eyebrow" style="color:#bfe3eb">Offline Workbench + Python Out-of-Sample Backtest Engine</p>
+        <h2 id="kit-heading">Want to test your strategy out-of-sample before risking real capital?</h2>
+        <p style="max-width:740px;margin:0 0 14px">Get the <strong>Crypto Perp Risk &amp; Out-of-Sample Backtest Kit ($24)</strong> from Li Pi Studio: an offline multi-tool HTML workbench (position sizer, expectancy &amp; drawdown stress simulator, trade journal CSV analyzer), plus a zero-dependency Python 3 out-of-sample backtest lab with strict train/holdout isolation, real fee/slippage/funding deduction, 3 benchmark strategies, and a full unit test suite.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="https://aivaynhi.gumroad.com/" target="_blank" rel="noopener">Get the Kit on Gumroad ($24)</a>
+          <a class="btn btn-ghost" href="/web-mau/en/ai-cost-calculator/">Free AI API cost calculator</a>
+        </div>
+        <p class="small" style="color:#e6eef0;margin-top:12px">One-time download via Gumroad. Checkout accepts Visa, Mastercard, American Express, Apple Pay and Google Pay.</p>
+      </div>
+      <p class="small" style="margin-top:14px">Need a perpetual futures exchange with transparent Tier-0 fees? <a href="https://okx.com/join/LFYFF3IJ" target="_blank" rel="noopener sponsored">Explore OKX</a> (optional affiliate link — we may earn a referral fee at no extra cost to you).</p>
+    </div>
+  </section>
+
+  <section class="alt faq" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <details>
+        <summary>How is fee-adjusted position sizing different from standard calculators?</summary>
+        <p>Standard position sizers divide your dollar risk solely by <code>|Entry − Stop|</code>. On a tight stop (e.g., 0.5%–1.0% away), taker fees (0.10% round-trip) plus slippage (0.06% round-trip) can add 15%–30% to your actual loss. This calculator solves for the exact coin quantity where price loss plus entry/exit fees, slippage and adverse funding equals your target risk cap.</p>
+      </details>
+      <details>
+        <summary>Are the exchange fee presets guaranteed to match my account?</summary>
+        <p>No — they are editable standard Tier-0 / VIP0 reference defaults as of December 2026 (OKX 0.02%/0.05%, Binance 0.02%/0.05%, Bybit 0.02%/0.055%, Hyperliquid 0.015%/0.045%). Your actual rate depends on your VIP tier, volume, or fee discounts, so you can edit both Maker and Taker fields directly.</p>
+      </details>
+      <details>
+        <summary>Is this financial advice or a trading signal?</summary>
+        <p>No. This calculator and our digital toolkits are strictly educational risk-management and quantitative research utilities. Perpetual futures carry high risk of loss and no tool guarantees profits.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Li Pi Studio</strong> · <a href="/web-mau/en/">Home</a> · <a href="/web-mau/en/services/">Services &amp; toolkits</a> · <a href="/web-mau/en/calculator/">Seller profit calculator</a> · <a href="/web-mau/en/ai-cost-calculator/">AI cost calculator</a> · <a href="/web-mau/en/perp-risk-calculator/">Perp risk calculator</a> · <a href="https://aivaynhi.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a></p>
+    <p class="small">Educational risk-management tool only — not financial advice. Always verify exchange fees, contract specs, margin rules and liquidation prices on your exchange before placing any trade.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PRESETS = {
+    okx: { name: "OKX Perp", maker: 0.020, taker: 0.050, note: "OKX Perp standard Tier-0/VIP0 editable defaults: Maker 0.020% · Taker 0.050%. Verify your account tier on OKX." },
+    binance: { name: "Binance Futures", maker: 0.020, taker: 0.050, note: "Binance USD-M Futures standard VIP0 editable defaults: Maker 0.020% · Taker 0.050% (before BNB discount)." },
+    bybit: { name: "Bybit Perp", maker: 0.020, taker: 0.055, note: "Bybit USDT Perp standard Non-VIP editable defaults: Maker 0.020% · Taker 0.055%." },
+    hyperliquid: { name: "Hyperliquid Perp", maker: 0.015, taker: 0.045, note: "Hyperliquid Perp standard Tier-0 editable defaults: Maker 0.015% · Taker 0.045%." },
+    custom: { name: "Custom", maker: 0.020, taker: 0.050, note: "Custom exchange mode: edit Maker %, Taker %, slippage and 8h funding to match your venue." }
+  };
+
+  var state = { exchange: "okx", dir: "long" };
+  var $ = function(id){ return document.getElementById(id); };
+  function n(id){ var v = parseFloat($(id).value); return isFinite(v) ? v : 0; }
+  function money(v, signed){
+    if(!isFinite(v)) return "–";
+    var a = Math.abs(v);
+    var d = a >= 1000 ? 2 : (a >= 1 ? 2 : (a >= 0.01 ? 4 : 6));
+    var s = "$" + a.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+    if(v < 0) return "−" + s;
+    return signed && v > 0 ? "+" + s : s;
+  }
+  function priceFmt(v){
+    if(!isFinite(v) || v <= 0) return "–";
+    var d = v >= 1000 ? 2 : (v >= 1 ? 2 : (v >= 0.01 ? 4 : 6));
+    return "$" + v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function pct(v, d){ return (isFinite(v) ? v.toFixed(d === undefined ? 2 : d) : "0.00") + "%"; }
+
+  function setPressed(containerId, attr, val){
+    var btns = $(containerId).querySelectorAll("button");
+    for(var i = 0; i < btns.length; i++){
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute(attr) === val ? "true" : "false");
+    }
+  }
+
+  function applyPreset(key){
+    state.exchange = key;
+    setPressed("exchangePresets", "data-ex", key);
+    var p = PRESETS[key];
+    if(key !== "custom"){
+      $("makerFee").value = p.maker.toFixed(3);
+      $("takerFee").value = p.taker.toFixed(3);
+    }
+    $("presetNote").textContent = p.note;
+    compute();
+  }
+
+  function setDir(dir){
+    state.dir = dir;
+    setPressed("dirToggle", "data-dir", dir);
+    var entry = n("entry"), stop = n("stop"), tp = n("tp");
+    if(dir === "short" && stop < entry && tp > entry){
+      var distSl = entry - stop;
+      var distTp = tp - entry;
+      $("stop").value = +(entry + distSl).toFixed(6);
+      $("tp").value = Math.max(0.000001, +(entry - distTp).toFixed(6));
+    } else if(dir === "long" && stop > entry && tp < entry){
+      var distSl2 = stop - entry;
+      var distTp2 = entry - tp;
+      $("stop").value = Math.max(0.000001, +(entry - distSl2).toFixed(6));
+      $("tp").value = +(entry + distTp2).toFixed(6);
+    }
+    compute();
+  }
+
+  function compute(){
+    var equity = Math.max(0, n("equity"));
+    var riskPct = Math.max(0, n("riskPct"));
+    var entry = n("entry");
+    var stop = n("stop");
+    var tp = n("tp");
+    var orderType = $("orderType").value;
+    var feePct = orderType === "maker" ? Math.max(0, n("makerFee")) : Math.max(0, n("takerFee"));
+    var slipPct = Math.max(0, n("slippage"));
+    var holdHours = Math.max(0, n("holdHours"));
+    var funding8hPct = n("funding8h");
+
+    var feeRate = feePct / 100;
+    var slipRate = slipPct / 100;
+    var sideFriction = feeRate + slipRate;
+    var intervals = holdHours / 8;
+    var fundingSigned = (state.dir === "long" ? 1 : -1) * (funding8hPct / 100) * intervals;
+
+    var err = "";
+    if(equity <= 0) err = "Enter an account equity greater than $0.";
+    else if(riskPct <= 0 || riskPct > 100) err = "Risk per trade must be between 0.01% and 100%.";
+    else if(entry <= 0 || stop <= 0 || tp <= 0) err = "Entry, Stop-Loss and Take-Profit prices must all be greater than 0.";
+    else if(state.dir === "long" && stop >= entry) err = "For a Long trade, Stop-Loss must be below Entry price.";
+    else if(state.dir === "long" && tp <= entry) err = "For a Long trade, Take-Profit must be above Entry price.";
+    else if(state.dir === "short" && stop <= entry) err = "For a Short trade, Stop-Loss must be above Entry price.";
+    else if(state.dir === "short" && tp >= entry) err = "For a Short trade, Take-Profit must be below Entry price.";
+    else if(sideFriction >= 0.5) err = "Combined fee + slippage per side is unrealistically high (>= 50%).";
+
+    var vBox = $("validationBox");
+    if(err){
+      vBox.style.display = "block";
+      vBox.textContent = err;
+      $("kpiCards").style.opacity = "0.45";
+      $("realityBox").style.display = "none";
+      return;
+    }
+    vBox.style.display = "none";
+    $("kpiCards").style.opacity = "1";
+    $("realityBox").style.display = "block";
+
+    var targetRisk = equity * (riskPct / 100);
+    var priceLossPerCoin = Math.abs(entry - stop);
+    var conservativeFundingUnit = entry * Math.max(0, fundingSigned);
+    var lossPerCoinAtStop = priceLossPerCoin + entry * sideFriction + stop * sideFriction + conservativeFundingUnit;
+    var coins = targetRisk / lossPerCoinAtStop;
+    var notional = coins * entry;
+    var effLev = notional / equity;
+
+    var entryFee = coins * entry * feeRate;
+    var entrySlip = coins * entry * slipRate;
+    var exitFeeTp = coins * tp * feeRate;
+    var exitSlipTp = coins * tp * slipRate;
+    var fundingUsd = coins * entry * fundingSigned;
+    var totalFrictionTp = entryFee + entrySlip + exitFeeTp + exitSlipTp + fundingUsd;
+
+    var exitFeeSl = coins * stop * feeRate;
+    var exitSlipSl = coins * stop * slipRate;
+    var totalFrictionSl = entryFee + entrySlip + exitFeeSl + exitSlipSl + Math.max(0, fundingUsd);
+    var frictionPctOfR = (totalFrictionSl / targetRisk) * 100;
+
+    var grossTp = state.dir === "long" ? coins * (tp - entry) : coins * (entry - tp);
+    var netTp = grossTp - totalFrictionTp;
+    var grossR = grossTp / targetRisk;
+    var netR = netTp / targetRisk;
+
+    var bePrice = state.dir === "long"
+      ? entry * (1 + sideFriction + fundingSigned) / (1 - sideFriction)
+      : entry * (1 - sideFriction - fundingSigned) / (1 + sideFriction);
+    var beDiffPct = ((bePrice - entry) / entry) * 100;
+
+    $("outNotional").textContent = money(notional);
+    var coinDec = coins >= 100 ? 2 : (coins >= 1 ? 4 : 6);
+    $("outCoins").textContent = coins.toLocaleString("en-US", { maximumFractionDigits: coinDec }) + " coins · Target max stop-out loss: " + money(targetRisk) + " (" + pct(riskPct) + " of equity)";
+
+    $("outLev").textContent = effLev.toFixed(2) + "x";
+    if(effLev > 5){
+      $("outLevBadge").innerHTML = '<span class="badge bad">High leverage (&gt; 5x) — liquidation risk</span>';
+    } else if(effLev > 3){
+      $("outLevBadge").innerHTML = '<span class="badge warn">Elevated leverage (&gt; 3x)</span>';
+    } else {
+      $("outLevBadge").innerHTML = '<span class="badge good">Conservative (&le; 3x)</span>';
+    }
+
+    $("outBe").textContent = priceFmt(bePrice);
+    $("outBeDiff").textContent = (beDiffPct >= 0 ? "+" : "") + beDiffPct.toFixed(3) + "% from entry after friction";
+
+    $("outFriction").textContent = money(totalFrictionTp);
+    $("outFrictionPct").textContent = pct((totalFrictionTp / equity) * 100) + " of equity · " + pct(frictionPctOfR, 1) + " of 1R at stop";
+
+    $("outNetTp").textContent = money(netTp, true);
+    $("outNetTp").className = netTp >= 0 ? "pos" : "neg";
+    $("outNetR").textContent = "Net " + (netR >= 0 ? "+" : "") + netR.toFixed(2) + "R (Gross " + grossR.toFixed(2) + "R)";
+
+    var rBox = $("realityBox");
+    var notes = [];
+    if(frictionPctOfR > 25){
+      rBox.className = "alert bad";
+      notes.push("High friction drag: fees, slippage & funding eat " + pct(frictionPctOfR, 1) + " of your 1R risk budget. Consider a wider stop, limit (maker) entry, or skipping tight scalps.");
+    } else if(frictionPctOfR > 15){
+      rBox.className = "alert warn";
+      notes.push("Small-Account Reality Check: round-trip friction eats " + pct(frictionPctOfR, 1) + " of 1R (> 15% threshold). Your win rate or R-multiple must compensate for this drag.");
+    } else {
+      rBox.className = "alert good";
+      notes.push("Friction check passed: round-trip friction is " + pct(frictionPctOfR, 1) + " of 1R (under the 15% drag threshold).");
+    }
+    if(equity < 500){
+      notes.push("With a $" + equity.toLocaleString("en-US") + " account, also verify exchange minimum contract size and avoid chasing high leverage to force dollar gains.");
+    }
+    if(netTp <= 0){
+      rBox.className = "alert bad";
+      notes.push("Take-profit does not even clear round-trip friction — net profit at TP is negative.");
+    }
+    rBox.textContent = notes.join(" ");
+
+    var rows = [
+      ["Entry + Exit Fees (" + orderType + " " + feePct.toFixed(3) + "%/side)", entryFee + exitFeeTp, ((entryFee + exitFeeSl) / targetRisk) * 100],
+      ["Entry + Exit Slippage (" + slipPct.toFixed(3) + "%/side)", entrySlip + exitSlipTp, ((entrySlip + exitSlipSl) / targetRisk) * 100],
+      ["Funding Drag (" + intervals.toFixed(1) + " × 8h @ " + funding8hPct.toFixed(3) + "%)", fundingUsd, (fundingUsd / targetRisk) * 100],
+      ["Total Round-Trip Friction (at TP)", totalFrictionTp, (totalFrictionTp / targetRisk) * 100]
+    ];
+    $("breakdownBody").innerHTML = rows.map(function(r, idx){
+      var strong = idx === rows.length - 1;
+      return "<tr><td>" + (strong ? "<strong>" + r[0] + "</strong>" : r[0]) +
+        '</td><td class="num">' + (strong ? "<strong>" + money(r[1]) + "</strong>" : money(r[1])) +
+        '</td><td class="num">' + (strong ? "<strong>" + pct(r[2], 1) + "</strong>" : pct(r[2], 1)) + "</td></tr>";
+    }).join("");
+
+    $("ddEquityLabel").textContent = money(equity);
+    $("ddRiskLabel").textContent = pct(riskPct);
+    var streaks = [3, 5, 8, 10];
+    $("ddBody").innerHTML = streaks.map(function(k){
+      var rem = equity * Math.pow(1 - riskPct / 100, k);
+      var dd = (1 - rem / equity) * 100;
+      var rec = rem > 0 ? ((equity / rem) - 1) * 100 : Infinity;
+      var note = dd < 10 ? "Manageable — routine variance" : (dd < 20 ? "Moderate — tighten discipline" : (dd < 35 ? "Severe — review edge & cut size" : "Critical — hard to recover"));
+      var cls = dd < 10 ? "pos" : (dd < 25 ? "warn-txt" : "neg");
+      return "<tr><td><strong>" + k + " losses in a row</strong></td>" +
+        '<td class="num">' + money(rem) + "</td>" +
+        '<td class="num ' + cls + '">−' + pct(dd) + "</td>" +
+        '<td class="num">+' + (isFinite(rec) ? pct(rec) : "∞") + "</td>" +
+        "<td>" + note + "</td></tr>";
+    }).join("");
+  }
+
+  $("exchangePresets").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-ex]");
+    if(btn) applyPreset(btn.getAttribute("data-ex"));
+  });
+  $("dirToggle").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-dir]");
+    if(btn) setDir(btn.getAttribute("data-dir"));
+  });
+  ["equity","riskPct","entry","stop","tp","orderType","makerFee","takerFee","slippage","holdHours","funding8h"].forEach(function(id){
+    $(id).addEventListener("input", function(){
+      if(id === "makerFee" || id === "takerFee"){
+        state.exchange = "custom";
+        setPressed("exchangePresets", "data-ex", "custom");
+        $("presetNote").textContent = PRESETS.custom.note;
+      }
+      compute();
+    });
+    $(id).addEventListener("change", compute);
+  });
+  $("resetBtn").addEventListener("click", function(){
+    $("equity").value = "1000";
+    $("riskPct").value = "1.0";
+    $("entry").value = "100";
+    $("stop").value = "96";
+    $("tp").value = "108";
+    $("orderType").value = "taker";
+    $("slippage").value = "0.030";
+    $("holdHours").value = "24";
+    $("funding8h").value = "0.010";
+    state.dir = "long";
+    setPressed("dirToggle", "data-dir", "long");
+    applyPreset("okx");
+  });
+
+  applyPreset("okx");
+})();
+</script>
+</body>
+</html>
