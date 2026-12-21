@@ -1,7 +1,7 @@
 {
   "phien_ban": 2,
   "tieu_de": "Trạm Lọc Việc Làm Thời Vụ & Phổ Thông TP.HCM",
-  "cap_nhat": "11:43 21/12/2026 (ICT)",
+  "cap_nhat": "11:54 21/12/2026 (ICT)",
   "lien_he_tram": {
     "ten": "Li Pi Studio",
     "zalo": "0964390179",
@@ -70,31 +70,6 @@
       "source_title": "TUYỂN BẢO VỆ NGHỈ TRƯỚC TẾT 300K-600kNGÀY",
       "company": "VIỆT AN",
       "nguon_dang_luc": "09:09 20/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-133965661",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "Bảo vệ coi xe Nhà hàng 10h - 22h bao ăn 2 bữa GV",
-      "quan": "Tân Bình",
-      "muc_luong": "Đến 8 triệu/tháng",
-      "luong_so": 7500000,
-      "don_vi": "thang",
-      "nhom": "bao-ve",
-      "thoi_gian": "Cần tuyển nam bảo vệ, trông coi xe Nhà hàng Đường Phan Huy Ích, Gò Vấp cố định ca. Thời gian làm việc: Ca từ 10h - 22h c",
-      "the": [
-        "luong_lien",
-        "khong_thu_phi"
-      ],
-      "mo_ta": "Cần tuyển nam bảo vệ, trông coi xe Nhà hàng Đường Phan Huy Ích, Gò Vấp cố định ca. Thời gian làm việc: Ca từ 10h - 22h ca 12 tiếng/ ngày bao ăn 2 bữa, có tip tự giữ. Công việc chủ yếu trông coi xe, hướng dẫn khách đậu xe, giao tiếp vui vẻ lịch sự với khách hàng. Tuổi từ 18 đến 50 nhanh nhẹn, hoạt bát. Đồng phục áo…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/133965661.htm",
-      "source_title": "Bảo vệ coi xe Nhà hàng 10h - 22h bao ăn 2 bữa GV",
-      "company": "Nhà hàng Bia",
-      "nguon_dang_luc": "08:52 21/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     },
     {
@@ -573,25 +548,27 @@
       "updated_at": "21/12/2026"
     },
     {
-      "id": "viec-135774427",
+      "id": "viec-136432561",
       "loai": "viec",
       "is_sample": false,
-      "tieu_de": "TUYỂN NAM CÔNG NHÂN THỜI VỤ",
+      "tieu_de": "NHÂN VIÊN PHỤ BÁN & GÓI QUÀ QUẬN 12",
       "quan": "Quận 12",
-      "muc_luong": "Đến 525.000₫/ngày",
-      "luong_so": 350000,
+      "muc_luong": "Đến 350.000₫/ngày",
+      "luong_so": 280000,
       "don_vi": "ngay",
-      "nhom": "khac",
-      "thoi_gian": "ca 8 tiếng sáng 6h-14h, ca 8 tiếng hc 8h-17h, tuỳ chọn 1 trong 2 ca, bao 1 phần cơm",
-      "the": [],
-      "mo_ta": "Công ty Siam Brother VN cần tuyển công nhân thời vụ - Yêu cầu: nam - Chỉ cần CCCD - Lương: 350k/ ca 8 tiếng, 525k/ ca 12 tiếng - Bao cơm - Lãnh lương 2 lần / tháng, cụ thể chốt vào 10 tây lãnh ngày 15-18 tây, chốt 25 tây lãnh vào 31-2 tây - Giờ làm việc: làm từ thứ 2 đến thứ 7, nghỉ chủ nhật - ca 8 tiếng sáng 6h-14h…",
+      "nhom": "quan",
+      "thoi_gian": "Ca 1: 8h00- 12h00| Ca 2: 13h00- 17h00",
+      "the": [
+        "khong_thu_phi"
+      ],
+      "mo_ta": "Cuối năm bận rộn LÀM VIỆC - Tuyển NV phụ bán & gói quà NOEL 1. Lương : 280k - 350k/ ngày (hỗ trợ gói quà 400k/ngày) 2. Ca 1: 8h00- 12h00| Ca 2: 13h00- 17h00 3. Đ/C: 167 Nguyễn Ảnh Thủ, Trung Mỹ Tây, TPHCM (Q12 cũ) SĐT | Zalo: Thanh_(xem số liên hệ trong tin gốc) nêu bật -------- Tin tuyển dụng này được tổng từ nguồn…",
       "phone": "",
       "lien_he": "",
       "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/135774427.htm",
-      "source_title": "TUYỂN NAM CÔNG NHÂN THỜI VỤ",
-      "company": "CÔNG TY CP SIAM BROTHERS VN",
-      "nguon_dang_luc": "14:42 15/12/2026 (ICT)",
+      "source_url": "https://www.vieclamtot.com/136432561.htm",
+      "source_title": "NHÂN VIÊN PHỤ BÁN & GÓI QUÀ QUẬN 12",
+      "company": "",
+      "nguon_dang_luc": "11:54 16/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     },
     {
@@ -638,6 +615,31 @@
       "source_title": "PHỤC VỤ TIỆC CƯỚI T7/CN Q BÌNH THẠNH,Q1,Q3,Q10,TB",
       "company": " CÔNG TY TNHH MỘT THÀNH VIÊN GM GROUP",
       "nguon_dang_luc": "17:27 16/12/2026 (ICT)",
+      "updated_at": "21/12/2026"
+    },
+    {
+      "id": "viec-127776840",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "Nhân viên phục vụ TIỆC CƯỚI part time t7 cn",
+      "quan": "Tân Bình",
+      "muc_luong": "Đến 450.000₫/ngày",
+      "luong_so": 160000,
+      "don_vi": "ngay",
+      "nhom": "quan",
+      "thoi_gian": "Ca 08:00 – 22:15: 450K + cơm",
+      "the": [
+        "khong_kinh_nghiem",
+        "khong_thu_phi"
+      ],
+      "mo_ta": "TUYỂN PHỤC VỤ TIỆC CƯỚI PART-TIME Làm T7 & CN hằng tuần – Không cần kinh nghiệm – Không thu phí ADORA CENTER 431 Hoàng Văn Thụ, P. Tân Sơn Nhất Ca 08:00 – 22:15: 450K + cơm Ca 14:00 – 22:15: 250K + cơm Ca 17:00 – 22:15: 200k + cơm GALA CENTER415 Hoàng Văn Thụ, P. Tân Sơn Hòa Được mặc áo thun ,có hỗ trợ giày Ca 07:15…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "Chợ Tốt – Việc Làm Tốt",
+      "source_url": "https://www.vieclamtot.com/127776840.htm",
+      "source_title": "Nhân viên phục vụ TIỆC CƯỚI part time t7 cn",
+      "company": "VIỆC LÀM ĐỨC PHÚ THỊNH",
+      "nguon_dang_luc": "11:46 21/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     },
     {
