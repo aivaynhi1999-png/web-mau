@@ -1,7 +1,7 @@
 {
   "phien_ban": 2,
   "tieu_de": "Trạm Lọc Việc Làm Thời Vụ & Phổ Thông TP.HCM",
-  "cap_nhat": "02:45 21/12/2026 (ICT)",
+  "cap_nhat": "08:47 21/12/2026 (ICT)",
   "lien_he_tram": {
     "ten": "Li Pi Studio",
     "zalo": "0964390179",
@@ -450,7 +450,7 @@
       "source_url": "https://www.vieclamtot.com/133201437.htm",
       "source_title": "Tuyển nhân viên bán lạp xưởng ở Quận 7",
       "company": "Cappy Foods",
-      "nguon_dang_luc": "16:20 20/12/2026 (ICT)",
+      "nguon_dang_luc": "08:40 21/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     },
     {
@@ -478,27 +478,27 @@
       "updated_at": "21/12/2026"
     },
     {
-      "id": "viec-136431218",
+      "id": "viec-136291133",
       "loai": "viec",
       "is_sample": false,
-      "tieu_de": "1 PG NHÂN VIÊN PG SAMPLING QUẬN 7",
+      "tieu_de": "[LƯƠNG NGÀY] PHỤ KHO HÀNG TMDT HCM",
       "quan": "Quận 7",
-      "muc_luong": "250.000₫/ngày",
+      "muc_luong": "Đến 530.000₫/ngày",
       "luong_so": 250000,
       "don_vi": "ngay",
-      "nhom": "quan",
-      "thoi_gian": "⏰ Ca làm: 14:00 - 21:00",
+      "nhom": "kho",
+      "thoi_gian": "05h – 09h: 190K",
       "the": [
-        "khong_thu_phi"
+        "luong_lien"
       ],
-      "mo_ta": "FEDDY TUYỂN DỤNG - PG SAMPLING CHẢ LỤA G & WYN Việc cuối tuần, chạy đến Tết! Địa điểm: LOTTE Mart Quận 7, TP.HCM Thời gian: Thứ 7 & Chủ Nhật, từ nay đến Tết ⏰ Ca làm: 14:00 - 21:00 Thu nhập: 250.000đ/ca (7 tiếng) Số lượng: 01 PG Công việc: - Mời khách dùng thử chả lụa G & WYN. - Giới thiệu, tư vấn bán hàng - Giữ quầy…",
+      "mo_ta": "KHO SHOPEE TUYỂN NAM THỜI VỤ KHO – 12/12 ĐẾN 14/12 CÓ NHẬN THỜI VỤ HÀNG NGÀY Nam 18–39 tuổi | Được chọn ngày + ca làm Làm ngày 12–14/12 có hỗ trợ lương ngày + PHỤ CẤP THÊM (SẼ UPDATE SAU) Yêu cầu: CCCD gốc HOẶC VNIED mức 2 Công việc: Phân loại, sắp xếp hàng hóa tại kho. ⏰ NHIỀU CA – ĐƯỢC CHỌN CA: 05h – 09h: 190K 09h…",
       "phone": "",
       "lien_he": "",
       "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/136431218.htm",
-      "source_title": "1 PG NHÂN VIÊN PG SAMPLING QUẬN 7",
-      "company": "",
-      "nguon_dang_luc": "11:14 16/12/2026 (ICT)",
+      "source_url": "https://www.vieclamtot.com/136291133.htm",
+      "source_title": "💵[LƯƠNG NGÀY] PHỤ KHO HÀNG TMDT HCM",
+      "company": "CÔNG TY TNHH GRGR ",
+      "nguon_dang_luc": "20:57 15/12/2026 (ICT)",
       "updated_at": "21/12/2026"
     },
     {
