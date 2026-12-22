@@ -1,40 +1,51 @@
-# web-mau – 6 website mẫu một trang (3 mẫu nền + 3 mẫu mùa Tết) cho SMB Việt Nam
+# web-mau — Trang mẫu & phễu công cụ miễn phí | Sample sites & free tool hubs
 
-Portfolio demo cho dịch vụ làm web một trang cho quán nhỏ chỉ có Facebook/Zalo (kế hoạch: `/workspace/company-os/chien-luoc/KE_HOACH_MXH.md`, phương án B). **Toàn bộ nội dung là minh họa/hư cấu.**
+Địa chỉ / Live site: https://aivaynhi1999-png.github.io/web-mau/
 
-| Mẫu | Thương hiệu hư cấu | Thư mục |
-|---|---|---|
-| Quán cà phê | Hiên Mật Ong Coffee & Bakery | `cafe/` |
-| Spa / Salon | Ngọc Lục Bình Spa & Salon | `spa/` |
-| Homestay Đà Lạt | Gió Ngàn Thông Homestay | `homestay/` |
-| Thuê áo dài Tết (mẫu Tết 2027) | Mai Vàng – Thuê áo dài Tết | `ao-dai-tet/` |
-| Ưu đãi Tết quán cà phê (voucher QR mẫu) | Nắng Xuân Coffee | `cafe-tet/` |
-| Pet spa & khách sạn thú cưng dịp Tết | Bé Cún Pet Spa & Hotel | `pet-spa/` |
+## Tiếng Việt
 
-Trang tổng hợp: `index.html`. HTML/CSS tĩnh, JS chỉ có ở homestay (công cụ tính tiền ~10 dòng). Không tracker, không cookie, không phông ngoài, không bản đồ nhúng (nút mở Google Maps).
+### Sống Sài Gòn — tiện ích miễn phí cho người dân TP.HCM
+Tra cứu phường mới sau sáp nhập, phòng trọ và biên bản bàn giao chống mất cọc, việc làm, dịch vụ thiết yếu. Giao diện chữ to, dễ dùng cho người lớn tuổi.
 
-## Chạy thử tại máy
-```
-python3 -m http.server 8099      # rồi mở http://127.0.0.1:8099/
-```
+- Ứng dụng Sống Sài Gòn: https://wifi-dulich.apps.grok.bot
+- Phễu tra cứu Sống Sài Gòn (173 trang): https://aivaynhi1999-png.github.io/web-mau/song-saigon/
+  - Tra cứu 102 phường/xã mới theo 22 quận/huyện cũ: https://aivaynhi1999-png.github.io/web-mau/song-saigon/
+  - Biên bản bàn giao phòng trọ chống mất cọc (checklist 12 mục, in/lưu PDF): https://aivaynhi1999-png.github.io/web-mau/song-saigon/bien-ban-ban-giao-phong-tro/
+  - Máy tính tiền điện nước & tiền phòng trọ: https://aivaynhi1999-png.github.io/web-mau/song-saigon/tinh-tien-dien-nuoc-phong-tro/
+  - Nhà thuốc, sửa xe & dịch vụ thiết yếu theo 22 quận/huyện: https://aivaynhi1999-png.github.io/web-mau/song-saigon/dich-vu-thiet-yeu/
+  - Việc làm theo 22 quận/huyện: https://aivaynhi1999-png.github.io/web-mau/song-saigon/viec-lam-thoi-vu/
+  - Sơ đồ trang: https://aivaynhi1999-png.github.io/web-mau/song-saigon/sitemap.xml
 
-## Kiểm thử (cần Chrome; `cd tools && npm i` một lần)
-```
-tools/run-lighthouse.sh http://127.0.0.1:8099 local   # Lighthouse mobile, 4 hạng mục, lưu JSON+HTML
-node tools/check.mjs http://127.0.0.1:8099 .          # ảnh chụp 360px/1280px, tràn ngang, ảnh lỗi, lỗi console, link nội bộ
-node tools/test-homestay.mjs http://127.0.0.1:8099    # hành vi công cụ tính tiền
-npx html-validate@10 index.html */index.html           # cấu hình .htmlvalidate.json
-```
-Kết quả nằm ở `*/lighthouse/`, `lighthouse-hub/`, `*/screenshots/`, `validation/`; quy trình 9 bước và bằng chứng từng bước ở `*/PROCESS_EVIDENCE.md`.
+### Công cụ nhỏ miễn phí cho người bán hàng và doanh nghiệp nhỏ
+- Bộ công cụ miễn phí (tiếng Anh): https://aivaynhi1999-png.github.io/web-mau/global-tools/
+  - PackProof — bằng chứng đóng gói đơn hàng: https://packproof.apps.grok.bot
+  - NoShowShield — nhắc lịch hẹn, giảm khách không đến: https://noshowshield.apps.grok.bot
+  - QuoteNudge — theo dõi và nhắc báo giá: https://quotenudge-6098.apps.grok.bot
 
-## Triển khai
-`deploy-pages.sh` tạo repo public `aivaynhi1999-png/web-mau` và bật GitHub Pages từ `main` (đã được Li duyệt đăng công khai ngày 14/12/2026 11:55 ICT). Địa chỉ: https://aivaynhi1999-png.github.io/web-mau/
+Các công cụ trên trang phễu dùng miễn phí, không cần đăng nhập. Credit tùy chọn trong ứng dụng không bao giờ hết hạn.
 
-## Thay cho khách thật
-Đổi tên, giá, ảnh (ảnh khách cung cấp hoặc ảnh Unsplash có ghi nguồn), số điện thoại/Zalo/Messenger ở đầu mỗi `index.html`, địa chỉ và giờ mở cửa, JSON-LD, tên miền trong thẻ canonical/og.
+### Website mẫu một trang cho cửa hàng nhỏ
+Sáu mẫu minh họa (`cafe/`, `spa/`, `homestay/`, `ao-dai-tet/`, `cafe-tet/`, `pet-spa/`); toàn bộ nội dung là minh họa/hư cấu. Trang tổng hợp: https://aivaynhi1999-png.github.io/web-mau/
 
-## Ảnh
-Unsplash (xem `CREDITS.md`). Đã cắt tỉ lệ, nén WebP (≤ ~124 KB/ảnh).
+## English
 
-## Mẫu mùa Tết 2027 (thêm 14/12/2026)
-Ba trang `ao-dai-tet/`, `cafe-tet/`, `pet-spa/` cùng khung với 3 mẫu nền. Mọi số liệu ghi là "mẫu"; số Zalo để dạng `09xx xxx xxx`; không có số điện thoại thật. Mã QR trong `cafe-tet/img/` là mã mẫu (chứa chuỗi chữ, không dẫn tới trang nào). Kiểm thử: `node tools/check-tet.mjs http://127.0.0.1:8099 .`
+### Sống Sài Gòn — free utility for Ho Chi Minh City residents
+Look up the new merged wards, find rooms and handover checklists that protect deposits, jobs and essential services. Large-text, senior-friendly interface. (Vietnamese language.)
+
+- Sống Sài Gòn app: https://wifi-dulich.apps.grok.bot
+- Sống Sài Gòn lookup hub (173 pages): https://aivaynhi1999-png.github.io/web-mau/song-saigon/
+  - Room handover checklist (deposit protection, print/save PDF): https://aivaynhi1999-png.github.io/web-mau/song-saigon/bien-ban-ban-giao-phong-tro/
+  - Rent, electricity & water bill calculator: https://aivaynhi1999-png.github.io/web-mau/song-saigon/tinh-tien-dien-nuoc-phong-tro/
+  - Pharmacies, motorbike repair & essential services by district: https://aivaynhi1999-png.github.io/web-mau/song-saigon/dich-vu-thiet-yeu/
+  - Jobs by district: https://aivaynhi1999-png.github.io/web-mau/song-saigon/viec-lam-thoi-vu/
+
+### Free micro-tools for sellers, salons & contractors
+- Free micro-tools hub: https://aivaynhi1999-png.github.io/web-mau/global-tools/
+  - PackProof — packing proof for online orders: https://packproof.apps.grok.bot
+  - NoShowShield — appointment reminders to reduce no-shows: https://noshowshield.apps.grok.bot
+  - QuoteNudge — quote follow-up reminders: https://quotenudge-6098.apps.grok.bot
+
+Tools in the hubs are free and run in the browser with no sign-up. Optional in-app Credits never expire.
+
+### One-page sample websites for small local businesses
+Six demo templates (`cafe/`, `spa/`, `homestay/`, `ao-dai-tet/`, `cafe-tet/`, `pet-spa/`); all content is illustrative/fictional. Hub: https://aivaynhi1999-png.github.io/web-mau/
