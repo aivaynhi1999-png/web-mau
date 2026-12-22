@@ -1,7 +1,7 @@
 {
   "phien_ban": 2,
   "tieu_de": "Trạm Lọc Việc Làm Thời Vụ & Phổ Thông TP.HCM",
-  "cap_nhat": "22:36 21/12/2026 (ICT)",
+  "cap_nhat": "07:29 22/12/2026 (ICT)",
   "lien_he_tram": {
     "ten": "Li Pi Studio",
     "zalo": "0964390179",
@@ -43,8 +43,175 @@
       "source_url": "https://www.vieclamtot.com/136011780.htm",
       "source_title": "NHÂN VIÊN QUẸT THẺ XE 300.000Đ – 500.000Đ/NGÀY",
       "company": "CÔNG TY CP DV BẢO VỆ NAM KỲ",
-      "nguon_dang_luc": "19:58 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "nguon_dang_luc": "02:18 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-136542267",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "Tuyển thợ phụ nữ tại xưởng may (ko cần biết may)",
+      "quan": "Gò Vấp",
+      "muc_luong": "Đến 295.000₫/ngày",
+      "luong_so": 270000,
+      "don_vi": "ngay",
+      "nhom": "kho",
+      "thoi_gian": "Làm giờ hành chính: Làm từ 8h -17h",
+      "the": [],
+      "mo_ta": "Cần tuyển 2 thợ phụ nữ làm việc tại Bùi Quang Là, Gò Vấp (khúc Phan Huy Ích) - Lương: 270k/ngày + cơm trưa 25k. - Tăng ca x 1.5 (nếu tăng ca thì có thêm cơm tối 25k) - Làm giờ hành chính: Làm từ 8h -17h - Thứ 6 chốt, thứ 7 lãnh lương - Gấp quần áo, đóng gói, dán tem mạc, phụ thợ chính,… Công việc ổn định tới tết…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "Chợ Tốt – Việc Làm Tốt",
+      "source_url": "https://www.vieclamtot.com/136542267.htm",
+      "source_title": "Tuyển thợ phụ nữ tại xưởng may (ko cần biết may)",
+      "company": "Thuý Nguyễn",
+      "nguon_dang_luc": "05:59 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71456726",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "LƯƠNG NGÀY - TUYỂN VIỆC LÀM KHO CHÉN BÁT DỤNG CỤ TIỆC",
+      "quan": "TP. Thủ Đức",
+      "muc_luong": "Từ 200.000₫/ngày",
+      "luong_so": 200000,
+      "don_vi": "ngay",
+      "nhom": "kho",
+      "thoi_gian": "",
+      "the": [
+        "khong_kinh_nghiem",
+        "luong_lien"
+      ],
+      "mo_ta": "TUYỂN NHÂN VIÊN PHỤ KHO CHÉN BÁT, DỤNG CỤ Bạn đang tìm kiếm một công việc phù hợp, không yêu cầu kinh nghiệm? Hãy tham gia vị trí Phụ kho chén bát, dụng cụ và góp sức giữ cho kho hàng luôn ngăn nắp, sẵn sàng phục vụ khách thuê. Công việc chính: - Sắp xếp, bảo quản chén bát và các dụng cụ trong kho. - Soạn dụng cụ theo…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-thu-duc-ho-chi-minh/luong-ngay-tuyen-viec-lam-kho-chen-bat-dung-cu-tiec-id71456726",
+      "source_title": "LƯƠNG NGÀY - TUYỂN VIỆC LÀM KHO CHÉN BÁT DỤNG CỤ TIỆC",
+      "company": "Minh Tiến",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71431602",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "VIỆC LÀM THỜI VỤ - LƯƠNG LIỀN - KHÔNG CẦN KINH NGHIỆM",
+      "quan": "Gò Vấp",
+      "muc_luong": "35 - 40.000₫/giờ",
+      "luong_so": 35000,
+      "don_vi": "gio",
+      "nhom": "quan",
+      "thoi_gian": "",
+      "the": [
+        "khong_kinh_nghiem",
+        "luong_lien",
+        "khong_thu_phi"
+      ],
+      "mo_ta": "TUYỂN NHÂN VIÊN PART-TIME – NHẬN VIỆC NGAY Ưu điểm - Việc làm liên tục từ Thứ 2 – Chủ nhật. - Lịch rất linh hoạt: rảnh ngày nào đăng ký ngày đó. - Không yêu cầu kinh nghiệm, không thu phí. - Hoa hồng khi giới thiệu bạn đi làm. Vị trí & Quyền lợi 1) Nam/Nữ phục vụ tiệc cưới - Địa điểm: Grand Palace 2 (107 Lũy Bán Bích…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/nhan-vien-phuc-vu-quan-go-vap-ho-chi-minh/viec-lam-thoi-vu-luong-lien-khong-can-kinh-nghiem-id71431602",
+      "source_title": "VIỆC LÀM THỜI VỤ - LƯƠNG LIỀN - KHÔNG CẦN KINH NGHIỆM",
+      "company": "Nguyễn Văn Luân",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71425679",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "LƯƠNG NGÀY - GRGR NHẬN THỜI VỤ PHỤ BƯU CỤC KHO SP/X",
+      "quan": "Bình Tân",
+      "muc_luong": "200 - 555.000₫/ngày",
+      "luong_so": 200000,
+      "don_vi": "ngay",
+      "nhom": "kho",
+      "thoi_gian": "10h–24h: 529.000đ",
+      "the": [
+        "luong_lien"
+      ],
+      "mo_ta": "Tuyển thời vụ phụ kho (lương nhận theo ca/ngày) — nhận làm ngay Lương theo ca (chọn ca và ngày làm): - 10h–24h: 529.000đ - 9h–18h: 360.000đ - 22h–6h: 330.000đ - 10h–16h: 246.000đ - 17h–24h: 283.000đ - 5h–9h: 190.000đ - 11h–17h: 212.000đ - 16h–22h: 236.000đ - 11h–20h: 340.000đ Địa điểm: bưu cục và kho tại các quận…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-binh-tan-ho-chi-minh/luong-ngay-grgr-nhan-thoi-vu-phu-buu-cuc-kho-sp-x-id71425679",
+      "source_title": "LƯƠNG NGÀY - GRGR NHẬN THỜI VỤ PHỤ BƯU CỤC KHO SP/X",
+      "company": "Hoài Phương",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71455822",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "LÀM THÊM LƯƠNG NGÀY PHỤ KHO GIAO HÀNG NHANH",
+      "quan": "Bình Tân",
+      "muc_luong": "Đến 330.000₫/ngày",
+      "luong_so": 330000,
+      "don_vi": "ngay",
+      "nhom": "kho",
+      "thoi_gian": "⏰ **Thời gian:** 21:00 – 06:00",
+      "the": [
+        "luong_lien"
+      ],
+      "mo_ta": "ĐƠN VỊ GIAO HÀNG TUYỂN PHỤ KHO CA ĐÊM Bạn đang tìm việc làm ca đêm, nhận lương nhanh? Tham khảo ngay nhé! Thu nhập: 330K/ca – nhận lương mỗi ngày ⏰ Thời gian: 21:00 – 06:00 Công việc: Phụ kho, phân loại và sắp xếp hàng hóa Địa điểm: Kho số 2, KCN Tân Bình mở rộng, Cụm 5-1, đường M12, phường Bình Hưng Hòa, quận Bình…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-binh-tan-ho-chi-minh/lam-them-luong-ngay-phu-kho-giao-hang-nhanh-id71455822",
+      "source_title": "LÀM THÊM LƯƠNG NGÀY PHỤ KHO GIAO HÀNG NHANH",
+      "company": "Khôi Nguyên",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71257780",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "TUYỂN NAM LAO ĐỘNG CƠ KHÍ - TRẢ LƯƠNG THEO NGÀY",
+      "quan": "Tân Phú",
+      "muc_luong": "Từ 450.000₫/ngày",
+      "luong_so": 450000,
+      "don_vi": "ngay",
+      "nhom": "kho",
+      "thoi_gian": "",
+      "the": [],
+      "mo_ta": "TUYỂN NAM LAO ĐỘNG CƠ KHÍ - TRẢ LƯƠNG THEO NGÀY Công việc: Việc làm lao động cơ khí Lương: 450k/ngày Địa chỉ: Kho Tân Bình, cổng số 2 (đối diện) số 226, Đường tô hiệu, Phường Phú Thạnh, Quận Tân Phú Liên hệ làm việc: Chị Lan",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/cong-nhan-thoi-vu-quan-tan-phu-ho-chi-minh/tuyen-nam-thoi-vu-tra-luong-theo-ngay-id71257780",
+      "source_title": "TUYỂN NAM LAO ĐỘNG CƠ KHÍ - TRẢ LƯƠNG THEO NGÀY",
+      "company": "Chị Lan",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
+    },
+    {
+      "id": "viec-mb-71430546",
+      "loai": "viec",
+      "is_sample": false,
+      "tieu_de": "Tuyển 10 Nữ Làm Thời Vụ Đến Tết - Lương 220k/Ngày",
+      "quan": "Bình Chánh",
+      "muc_luong": "220 - 400.000₫/ngày",
+      "luong_so": 220000,
+      "don_vi": "ngay",
+      "nhom": "khac",
+      "thoi_gian": "+ Ca chính: 08:00 – 17:00 (nghỉ trưa 1 giờ) ⏰",
+      "the": [
+        "khong_kinh_nghiem"
+      ],
+      "mo_ta": "Tuyển gấp 10 bạn nữ làm thời vụ đến Tết! Công ty Cổ phần Văn hóa Đông A cần tuyển: - Vị trí: Làm bìa sách, xếp hộp giấy (việc nhẹ, không yêu cầu kinh nghiệm) - Số lượng: 10 nữ - Thời gian: Thời vụ đến Tết + Ca chính: 08:00 – 17:00 (nghỉ trưa 1 giờ) ⏰ + Tăng ca (nếu cần): 17:00 – 21:00 Lương & chế độ: - Lương cơ bản:…",
+      "phone": "",
+      "lien_he": "",
+      "source_name": "MuaBan.net",
+      "source_url": "https://muaban.net/viec-lam/cong-nhan-huyen-binh-chanh-ho-chi-minh/tuyen-10-nu-lam-thoi-vu-den-tet-luong-220k-ngay-id71430546",
+      "source_title": "Tuyển 10 Nữ Làm Thời Vụ Đến Tết - Lương 220k/Ngày",
+      "company": "Nguyễn Trọng Nghĩa",
+      "nguon_dang_luc": "00:03 22/12/2026 (ICT)",
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136494382",
@@ -68,7 +235,7 @@
       "source_title": "Thợ ủi thời vụ",
       "company": "Thuý Nguyễn",
       "nguon_dang_luc": "21:09 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-134634075",
@@ -92,7 +259,7 @@
       "source_title": "HSSV PHỤC VỤ TIỆC CƯỚI THỨ 7, CHỦ NHẬT LƯƠNG LIỀN",
       "company": "GM GROUP",
       "nguon_dang_luc": "20:47 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136306086",
@@ -116,7 +283,7 @@
       "source_title": "VIỆC LÀM THỜI VỤ QUẬN 9 - ĐĂNG KÝ THEO LỊCH RÃNH",
       "company": "DUC PHU THINH",
       "nguon_dang_luc": "20:34 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136489008",
@@ -140,7 +307,7 @@
       "source_title": "Lương ngày - Tuyển nhân viên giao hàng xe máy 4 tiếng/ ngày",
       "company": "Trái Cây Nhiệt Tâm",
       "nguon_dang_luc": "20:32 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136163922",
@@ -165,31 +332,7 @@
       "source_title": "LƯƠNG LIỀN-LÀM THÊM T7/CN ➡️500K/NGÀY, NHẬN TỪ 15T",
       "company": "VIỆC LÀM LƯƠNG LIỀN",
       "nguon_dang_luc": "20:29 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-130253838",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "PHỤC VỤ TIỆC CƯỚI T7, CN LƯƠNG LIỀN",
-      "quan": "Gò Vấp",
-      "muc_luong": "Đến 520.000₫/ngày",
-      "luong_so": 380000,
-      "don_vi": "ngay",
-      "nhom": "quan",
-      "thoi_gian": "+ Ca 7h-22h :380k-400k+ tiền tip",
-      "the": [
-        "luong_lien"
-      ],
-      "mo_ta": "MỨC LƯƠNG BÊN DƯỚI CHƯA BAO GỒM PHỤ CẤP THÊM NGÀY 19 VÀ 20/12 TỪ 20-50K/CA, 40-100K NGUYÊN NGÀY TÙY CHI NHÁNH Yêu cầu: áo somi trắng dài tay, quần tây đen, giày đen. Bao cơm+ Tiền tip + Phụ cấp thêm 20k-40k tùy tiệc, tùy ngày Thời gian nghỉ ngơi 1-2 tiếng tùy ca. Có phụ cấp từ 20k/bạn khi theo nhóm Chi nhánh tự chọn…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/130253838.htm",
-      "source_title": "PHỤC VỤ TIỆC CƯỚI T7, CN LƯƠNG LIỀN",
-      "company": "GM GROUP",
-      "nguon_dang_luc": "20:27 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-135901097",
@@ -214,7 +357,7 @@
       "source_title": "PHỤC VỤ NHÀ HÀNG TIỆC CƯỚI PART-TIME T7 CN",
       "company": "VIỆC LÀM ĐỨC PHÚ THỊNH",
       "nguon_dang_luc": "20:26 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136151645",
@@ -236,32 +379,7 @@
       "source_title": "Cần người nữ phụ quán cơm gà",
       "company": "Cơm Gà Cẩm Hưng",
       "nguon_dang_luc": "20:10 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-136285449",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "PHỤC VỤ NHÀ HÀNG PART TIME T7 CN",
-      "quan": "Gò Vấp",
-      "muc_luong": "Đến 450.000₫/ngày",
-      "luong_so": 160000,
-      "don_vi": "ngay",
-      "nhom": "quan",
-      "thoi_gian": "Ca 08:00 – 22:15: 450K + cơm",
-      "the": [
-        "khong_kinh_nghiem",
-        "khong_thu_phi"
-      ],
-      "mo_ta": "TUYỂN PHỤC VỤ TIỆC CƯỚI PART-TIME Làm T7 & CN hằng tuần – Không cần kinh nghiệm – Không thu phí ADORA CENTER 431 Hoàng Văn Thụ, P. Tân Sơn Nhất Ca 08:00 – 22:15: 450K + cơm Ca 14:00 – 22:15: 250K + cơm Ca 17:00 – 22:15: 200k + cơm GALA CENTER415 Hoàng Văn Thụ, P. Tân Sơn Hòa Được mặc áo thun ,có hỗ trợ giày Ca 07:15…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/136285449.htm",
-      "source_title": "PHỤC VỤ NHÀ HÀNG PART TIME T7 CN",
-      "company": "VIỆC LÀM ĐỨC PHÚ THỊNH",
-      "nguon_dang_luc": "20:06 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-127776840",
@@ -286,32 +404,7 @@
       "source_title": "Nhân viên phục vụ TIỆC CƯỚI part time t7 cn",
       "company": "VIỆC LÀM ĐỨC PHÚ THỊNH",
       "nguon_dang_luc": "19:46 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-136174449",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "PHỤC VỤ TIỆC CƯỚI PART-TIME T7 CN",
-      "quan": "Tân Phú",
-      "muc_luong": "Đến 450.000₫/ngày",
-      "luong_so": 160000,
-      "don_vi": "ngay",
-      "nhom": "quan",
-      "thoi_gian": "Ca 08:00 – 22:15: 450K + cơm",
-      "the": [
-        "khong_kinh_nghiem",
-        "khong_thu_phi"
-      ],
-      "mo_ta": "TUYỂN PHỤC VỤ TIỆC CƯỚI PART-TIME Làm T7 & CN hằng tuần – Không cần kinh nghiệm – Không thu phí ADORA CENTER 431 Hoàng Văn Thụ, P. Tân Sơn Nhất Ca 08:00 – 22:15: 450K + cơm Ca 14:00 – 22:15: 250K + cơm Ca 17:00 – 22:15: 200k + cơm GALA CENTER415 Hoàng Văn Thụ, P. Tân Sơn Hòa Được mặc áo thun ,có hỗ trợ giày Ca 07:15…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "Chợ Tốt – Việc Làm Tốt",
-      "source_url": "https://www.vieclamtot.com/136174449.htm",
-      "source_title": "PHỤC VỤ TIỆC CƯỚI PART-TIME T7 CN",
-      "company": "VIỆC LÀM ĐỨC PHÚ THỊNH",
-      "nguon_dang_luc": "19:26 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-134939790",
@@ -336,7 +429,7 @@
       "source_title": "PHỤC VỤ PART-TIME NHÀ HÀNG TIỆC CƯỚI LƯƠNG LIỀN",
       "company": "Nhà hàng Bách Việt",
       "nguon_dang_luc": "18:59 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-133201437",
@@ -358,7 +451,7 @@
       "source_title": "Tuyển nhân viên bán lạp xưởng ở Quận 7",
       "company": "Cappy Foods",
       "nguon_dang_luc": "16:40 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     },
     {
       "id": "viec-136259353",
@@ -380,126 +473,7 @@
       "source_title": "LAO ĐỘNG PHỔ THÔNG LÀM THỜI VỤ",
       "company": "CÔNG TY NHỰA TÂN LẬP THÀNH",
       "nguon_dang_luc": "13:57 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-mb-71424835",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "TUYỂN CÔNG NHÂN LÀM QUẬN 2 ( Qua hầm thủ thiêm) LƯƠNG 500- 650k/ngày/8H",
-      "quan": "TP. Thủ Đức",
-      "muc_luong": "500 - 600.000₫/ngày",
-      "luong_so": 500000,
-      "don_vi": "ngay",
-      "nhom": "quan",
-      "thoi_gian": "Ca ngày: 7h - 17h (8h/ngày)",
-      "the": [],
-      "mo_ta": "Tuyển gấp 5 công nhân phụ việc – Q2 cũ (Đường Mai Chí Thọ - Nguyễn Cơ Thạch) (Qua hầm Thủ Thiêm là tới) Công việc chính: - Cắt sắt, tháo cốp pha, lắp giàn giáo - Dọn dẹp thiết bị, xịt nước rửa xe - Đổ bê tông, đục bê tông (biết sử dụng máy cắt, máy đục) Yêu cầu: - Nam/nữ trên 18 tuổi, sức khỏe tốt - Có CCCD/CMND…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "MuaBan.net",
-      "source_url": "https://muaban.net/viec-lam/cong-nhan-quan-thu-duc-ho-chi-minh/tuyen-cong-nhan-lam-quan-2-qua-ham-thu-thiem-luong-500-650k-ngay-8h-id71424835",
-      "source_title": "TUYỂN CÔNG NHÂN LÀM QUẬN 2 ( Qua hầm thủ thiêm) LƯƠNG 500- 650k/ngày/8H",
-      "company": "van nguyen",
-      "nguon_dang_luc": "00:03 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-mb-71456726",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "LƯƠNG NGÀY - TUYỂN VIỆC LÀM KHO CHÉN BÁT DỤNG CỤ TIỆC",
-      "quan": "TP. Thủ Đức",
-      "muc_luong": "Từ 200.000₫/ngày",
-      "luong_so": 200000,
-      "don_vi": "ngay",
-      "nhom": "kho",
-      "thoi_gian": "",
-      "the": [
-        "khong_kinh_nghiem",
-        "luong_lien"
-      ],
-      "mo_ta": "TUYỂN NHÂN VIÊN PHỤ KHO CHÉN BÁT, DỤNG CỤ Bạn đang tìm kiếm một công việc phù hợp, không yêu cầu kinh nghiệm? Hãy tham gia vị trí Phụ kho chén bát, dụng cụ và góp sức giữ cho kho hàng luôn ngăn nắp, sẵn sàng phục vụ khách thuê. Công việc chính: - Sắp xếp, bảo quản chén bát và các dụng cụ trong kho. - Soạn dụng cụ theo…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "MuaBan.net",
-      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-thu-duc-ho-chi-minh/luong-ngay-tuyen-viec-lam-kho-chen-bat-dung-cu-tiec-id71456726",
-      "source_title": "LƯƠNG NGÀY - TUYỂN VIỆC LÀM KHO CHÉN BÁT DỤNG CỤ TIỆC",
-      "company": "Minh Tiến",
-      "nguon_dang_luc": "00:03 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-mb-71425679",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "LƯƠNG NGÀY - GRGR NHẬN THỜI VỤ PHỤ BƯU CỤC KHO SP/X",
-      "quan": "Bình Tân",
-      "muc_luong": "200 - 555.000₫/ngày",
-      "luong_so": 200000,
-      "don_vi": "ngay",
-      "nhom": "kho",
-      "thoi_gian": "10h–24h: 529.000đ",
-      "the": [
-        "luong_lien"
-      ],
-      "mo_ta": "Tuyển thời vụ phụ kho (lương nhận theo ca/ngày) — nhận làm ngay Lương theo ca (chọn ca và ngày làm): - 10h–24h: 529.000đ - 9h–18h: 360.000đ - 22h–6h: 330.000đ - 10h–16h: 246.000đ - 17h–24h: 283.000đ - 5h–9h: 190.000đ - 11h–17h: 212.000đ - 16h–22h: 236.000đ - 11h–20h: 340.000đ Địa điểm: bưu cục và kho tại các quận…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "MuaBan.net",
-      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-binh-tan-ho-chi-minh/luong-ngay-grgr-nhan-thoi-vu-phu-buu-cuc-kho-sp-x-id71425679",
-      "source_title": "LƯƠNG NGÀY - GRGR NHẬN THỜI VỤ PHỤ BƯU CỤC KHO SP/X",
-      "company": "Hoài Phương",
-      "nguon_dang_luc": "00:03 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-mb-71430546",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "Tuyển 10 Nữ Làm Thời Vụ Đến Tết - Lương 220k/Ngày",
-      "quan": "Bình Chánh",
-      "muc_luong": "220 - 400.000₫/ngày",
-      "luong_so": 220000,
-      "don_vi": "ngay",
-      "nhom": "khac",
-      "thoi_gian": "+ Ca chính: 08:00 – 17:00 (nghỉ trưa 1 giờ) ⏰",
-      "the": [
-        "khong_kinh_nghiem"
-      ],
-      "mo_ta": "Tuyển gấp 10 bạn nữ làm thời vụ đến Tết! Công ty Cổ phần Văn hóa Đông A cần tuyển: - Vị trí: Làm bìa sách, xếp hộp giấy (việc nhẹ, không yêu cầu kinh nghiệm) - Số lượng: 10 nữ - Thời gian: Thời vụ đến Tết + Ca chính: 08:00 – 17:00 (nghỉ trưa 1 giờ) ⏰ + Tăng ca (nếu cần): 17:00 – 21:00 Lương & chế độ: - Lương cơ bản:…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "MuaBan.net",
-      "source_url": "https://muaban.net/viec-lam/cong-nhan-huyen-binh-chanh-ho-chi-minh/tuyen-10-nu-lam-thoi-vu-den-tet-luong-220k-ngay-id71430546",
-      "source_title": "Tuyển 10 Nữ Làm Thời Vụ Đến Tết - Lương 220k/Ngày",
-      "company": "Nguyễn Trọng Nghĩa",
-      "nguon_dang_luc": "00:03 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
-    },
-    {
-      "id": "viec-mb-71455822",
-      "loai": "viec",
-      "is_sample": false,
-      "tieu_de": "LÀM THÊM LƯƠNG NGÀY PHỤ KHO GIAO HÀNG NHANH",
-      "quan": "Bình Tân",
-      "muc_luong": "Đến 330.000₫/ngày",
-      "luong_so": 330000,
-      "don_vi": "ngay",
-      "nhom": "kho",
-      "thoi_gian": "⏰ **Thời gian:** 21:00 – 06:00",
-      "the": [
-        "luong_lien"
-      ],
-      "mo_ta": "ĐƠN VỊ GIAO HÀNG TUYỂN PHỤ KHO CA ĐÊM Bạn đang tìm việc làm ca đêm, nhận lương nhanh? Tham khảo ngay nhé! Thu nhập: 330K/ca – nhận lương mỗi ngày ⏰ Thời gian: 21:00 – 06:00 Công việc: Phụ kho, phân loại và sắp xếp hàng hóa Địa điểm: Kho số 2, KCN Tân Bình mở rộng, Cụm 5-1, đường M12, phường Bình Hưng Hòa, quận Bình…",
-      "phone": "",
-      "lien_he": "",
-      "source_name": "MuaBan.net",
-      "source_url": "https://muaban.net/viec-lam/nhan-vien-kho-quan-binh-tan-ho-chi-minh/lam-them-luong-ngay-phu-kho-giao-hang-nhanh-id71455822",
-      "source_title": "LÀM THÊM LƯƠNG NGÀY PHỤ KHO GIAO HÀNG NHANH",
-      "company": "Khôi Nguyên",
-      "nguon_dang_luc": "00:02 21/12/2026 (ICT)",
-      "updated_at": "21/12/2026"
+      "updated_at": "22/12/2026"
     }
   ]
 }
